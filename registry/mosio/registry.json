@@ -188,6 +188,22 @@
       "version": "1.1.0"
     },
     {
+      "name": "chalkboard",
+      "type": "mosio:recipe",
+      "title": "Chalkboard",
+      "description": "Chalk writes a sum on a clean dark green classroom board, a child asks, one wipe removes the wrong answer and the right one is written in the same spot. Good for lessons, myth-busting and word origins.",
+      "tags": [
+        "edukasi",
+        "cerita",
+        "tipografi"
+      ],
+      "ratios": [
+        "16:9",
+        "9:16"
+      ],
+      "version": "1.0.0"
+    },
+    {
       "name": "chat-testimoni",
       "type": "mosio:recipe",
       "title": "Chat testimonial",
@@ -200,6 +216,22 @@
       "ratios": [
         "9:16",
         "16:9"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "name": "circuit-board",
+      "type": "mosio:recipe",
+      "title": "Circuit board",
+      "description": "Copper traces, gold pads and white silkscreen on a green board, with a package drawn as light running along the copper. Good for routes, processes, delivery and how a system works.",
+      "tags": [
+        "teknologi",
+        "data",
+        "edukasi"
+      ],
+      "ratios": [
+        "16:9",
+        "9:16"
       ],
       "version": "1.0.0"
     },
@@ -371,6 +403,22 @@
         "9:16"
       ],
       "version": "1.1.0"
+    },
+    {
+      "name": "desktop-flythrough",
+      "type": "mosio:recipe",
+      "title": "Desktop flythrough",
+      "description": "Paper app cards on a sunlit desk, small pixel toys hopping between them to the beat, and one camera that whips along and finally pulls back. Good for product tours, workflows and launches.",
+      "tags": [
+        "teknologi",
+        "produk",
+        "promo"
+      ],
+      "ratios": [
+        "16:9",
+        "9:16"
+      ],
+      "version": "1.0.0"
     },
     {
       "name": "dev-console",
@@ -648,6 +696,22 @@
         "9:16"
       ],
       "version": "1.1.0"
+    },
+    {
+      "name": "isometric-picture-book",
+      "type": "mosio:recipe",
+      "title": "Isometric picture book",
+      "description": "Flat-colour isometric place where faceless people follow one rule in order and serif words land on the ground. Good for etiquette, queues, processes and how-it-works.",
+      "tags": [
+        "edukasi",
+        "ilustrasi",
+        "cerita"
+      ],
+      "ratios": [
+        "16:9",
+        "9:16"
+      ],
+      "version": "1.0.0"
     },
     {
       "name": "isometric-stack",
@@ -974,6 +1038,22 @@
       "ratios": [
         "9:16",
         "16:9"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "name": "memphis-diorama",
+      "type": "mosio:recipe",
+      "title": "Memphis diorama",
+      "description": "A tabletop model of a place in flat Memphis colour with ink outlines, violet shadows and tiny patterns, opening in a grainy frame, with small motions, a landmark that springs back and a night wave. Good for place stories, how-it-works explainers and calm ambient scenes.",
+      "tags": [
+        "ilustrasi",
+        "edukasi",
+        "cerita"
+      ],
+      "ratios": [
+        "16:9",
+        "9:16"
       ],
       "version": "1.0.0"
     },
@@ -1317,6 +1397,22 @@
       "version": "1.0.0"
     },
     {
+      "name": "printed-long-take",
+      "type": "mosio:recipe",
+      "title": "Printed long take",
+      "description": "A landscape drawn as a scratchboard print in ink, paper and a single red, crossed by one unbroken camera move with carved words, an arch and a peeled sheet. Good for journeys, place stories and documentary-style explainers.",
+      "tags": [
+        "cerita",
+        "edukasi",
+        "ilustrasi"
+      ],
+      "ratios": [
+        "16:9",
+        "9:16"
+      ],
+      "version": "1.0.0"
+    },
+    {
       "name": "product-ad",
       "type": "mosio:recipe",
       "title": "Product advertisement",
@@ -1548,6 +1644,22 @@
       "version": "1.1.0"
     },
     {
+      "name": "stickman-balok",
+      "type": "mosio:recipe",
+      "title": "Stickman balok",
+      "description": "A white cube-headed stick figure runs through a world of flat orthographic blocks, works a lever and crosses a drawbridge in one readable shot. Good for how-it-works demos, game-like lessons and playful stories.",
+      "tags": [
+        "edukasi",
+        "cerita",
+        "teknologi"
+      ],
+      "ratios": [
+        "16:9",
+        "9:16"
+      ],
+      "version": "1.0.0"
+    },
+    {
       "name": "stickman-garis",
       "type": "mosio:recipe",
       "title": "Line stickman",
@@ -1580,6 +1692,22 @@
       "version": "1.0.0"
     },
     {
+      "name": "stickman-karet",
+      "type": "mosio:recipe",
+      "title": "Stickman karet",
+      "description": "A hair-thin stickman with elastic limbs acts a small slapstick gag in a hand-inked 1930s set painted in sage, plaster and ivory. Good for story gags, product punchlines and gentle lessons.",
+      "tags": [
+        "cerita",
+        "ilustrasi",
+        "edukasi"
+      ],
+      "ratios": [
+        "16:9",
+        "9:16"
+      ],
+      "version": "1.0.0"
+    },
+    {
       "name": "stickman-klasik",
       "type": "mosio:recipe",
       "title": "Classic stickman",
@@ -1596,6 +1724,54 @@
       "version": "1.0.0"
     },
     {
+      "name": "stickman-lanskap",
+      "type": "mosio:recipe",
+      "title": "Stickman lanskap",
+      "description": "A thin-line figure with a plain ivory face works inside hand-painted anime-style landscapes: cobalt sky, turquoise distance, gouache grain and hard-edged shadows. Good for calm stories, craft lessons and gentle character pieces.",
+      "tags": [
+        "cerita",
+        "ilustrasi",
+        "edukasi"
+      ],
+      "ratios": [
+        "16:9",
+        "9:16"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "name": "stickman-meme",
+      "type": "mosio:recipe",
+      "title": "Stickman meme",
+      "description": "Scrappy painted meme characters with flattened white heads, heavy lids and heavy ink limbs act out a market story in a wide, warmly lit, layered world with a moving camera and bold subtitles. Good for funny anecdotes, street stories and punchy explainers.",
+      "tags": [
+        "cerita",
+        "ilustrasi",
+        "edukasi"
+      ],
+      "ratios": [
+        "16:9",
+        "9:16"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "name": "stickman-mitos",
+      "type": "mosio:recipe",
+      "title": "Stickman mitos",
+      "description": "Expressive cartoon characters in dark-brown contours and grouped cel shading act out a Greek myth in layered, directionally lit worlds, with every cut adding one visible fact. Good for myths, legends and history told as stories.",
+      "tags": [
+        "cerita",
+        "ilustrasi",
+        "edukasi"
+      ],
+      "ratios": [
+        "16:9",
+        "9:16"
+      ],
+      "version": "1.0.0"
+    },
+    {
       "name": "stickman-noir",
       "type": "mosio:recipe",
       "title": "Noir stickman",
@@ -1604,6 +1780,22 @@
         "cerita",
         "ilustrasi",
         "konten"
+      ],
+      "ratios": [
+        "16:9",
+        "9:16"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "name": "stickman-piksel",
+      "type": "mosio:recipe",
+      "title": "Stickman piksel",
+      "description": "A white pixel-art stick courier with a cap and satchel faces a three-way choice, presses a button and crosses a bridge, ending on a typed pixel reflection. Good for game-like stories, choice-and-consequence lessons and occupational vignettes.",
+      "tags": [
+        "cerita",
+        "edukasi",
+        "retro"
       ],
       "ratios": [
         "16:9",
@@ -1879,6 +2071,22 @@
         "9:16"
       ],
       "version": "1.1.0"
+    },
+    {
+      "name": "transit-map",
+      "type": "mosio:recipe",
+      "title": "Transit map",
+      "description": "A metro schematic printed on paper on a dark table, drawn by glowing pen tips under a tilted perspective camera, with falling interchanges, a river and a counter. Good for roadmaps, growth stories and route explainers.",
+      "tags": [
+        "data",
+        "edukasi",
+        "teknologi"
+      ],
+      "ratios": [
+        "16:9",
+        "9:16"
+      ],
+      "version": "1.0.0"
     },
     {
       "name": "two-ink-print",

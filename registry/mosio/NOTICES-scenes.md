@@ -409,6 +409,8 @@ https://shaders.paper.design
 `components/event-countdown-clock` and `components/news-caption-slam` come from Mosio recipes that adapted
 looks from lemo-opuscar, https://github.com/lemomo-ai/lemo-opuscar (MIT). Both files carry this notice.
 
+The lemo-derived recipes (see `NOTICES`) pin commit `413a6bd6d78ebd3bdd5abaec9538a26867f890df`; the seven styles added later (chalkboard, circuit-board, desktop-flythrough, isometric-picture-book, memphis-diorama, printed-long-take, transit-map) pin commit `9eb7739a0fca4c6990fe966cb8b87b1930f7193a`, the last MIT-licensed commit. Same notice.
+
 ```
 MIT License
 
@@ -432,6 +434,10 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+## stickman-video-director
+
+The `stickman-*` recipes (see `NOTICES`) adapt style direction from stickman-video-director, https://github.com/kaomei/stickman-video-director (MIT). The first twelve pin commit `7af3957dff97914b2d762fb248ee2427d7fca72c`; the later six (stickman-karet, stickman-lanskap, stickman-balok, stickman-meme, stickman-piksel, stickman-mitos) pin commit `0aea50274be6cb2b799a3a4e28ba7c680b8d8d8a`. Copyright (c) 2026 Stickman Video Director contributors. The MIT terms are the same as quoted under lemo-opuscar above.
 
 ## Other MIT libraries
 

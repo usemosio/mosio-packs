@@ -38,6 +38,30 @@ commit 413a6bd6d78ebd3bdd5abaec9538a26867f890df, `styles/ascii-crt/STYLE.md`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: the demo's glyph ramp, Earth-from-the-Moon picture, fall, zoom and CRT parameters ported to 2D text layers and gradients on one the timeline timeline instead of a Canvas and live 3D render(t), silent, brand tokens, vendor fonts, own content and continent outlines, performance rework for live preview.
 
+## chalkboard
+
+lemo-opuscar film styles
+https://github.com/lemomo-ai/lemo-opuscar
+commit 9eb7739a0fca4c6990fe966cb8b87b1930f7193a, `styles/chalkboard/STYLE.md`
+License: MIT. Copyright the upstream authors.
+Changes by Mosio: Rebuilt in 2D (SVG strokes with tapered pressure profiles, a tiling grain mask and CSS camera) instead of a canvas chalk engine with a WebGL post pass, with Indonesian digits and handwriting in place of Chinese stroke data, and without voice, subtitle plate or sound.
+
+## circuit-board
+
+lemo-opuscar film styles
+https://github.com/lemomo-ai/lemo-opuscar
+commit 9eb7739a0fca4c6990fe966cb8b87b1930f7193a, `styles/circuit-board/STYLE.md`
+License: MIT. Copyright the upstream authors.
+Changes by Mosio: Rebuilt in 2D (a layered 2D canvas for laminate, copper pour with rim passes, gold pads, a code-drawn 0/45/90 silkscreen font and blurred light, with the camera as a plain transform) instead of a live engine with nested boards and motion-blur sub-frames, with Latin Indonesian labels in place of hanzi and without voice, subtitle plate or sound.
+
+## desktop-flythrough
+
+lemo-opuscar film styles
+https://github.com/lemomo-ai/lemo-opuscar
+commit 9eb7739a0fca4c6990fe966cb8b87b1930f7193a, `styles/desktop-flythrough/STYLE.md`
+License: MIT. Copyright the upstream authors.
+Changes by Mosio: Rebuilt in 2D as HTML and CSS in a perspective stage (cards, layered-canvas pixel toys, blurred flat shadows, a transform camera) instead of a three.js voxel scene with sub-frame post-processing, with Indonesian interface text and without voice, subtitle bar or sound.
+
 ## empty-hallway-tape
 
 lemo-opuscar film styles
@@ -266,6 +290,22 @@ commit 413a6bd6d78ebd3bdd5abaec9538a26867f890df, `styles/halftone-dossier/STYLE.
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten for one the timeline timeline, silent, brand tokens, vendor fonts; halftone, paper and wipe drawn once into images; line boil and dust grain dropped for performance.
 
+## isometric-picture-book
+
+lemo-opuscar film styles
+https://github.com/lemomo-ai/lemo-opuscar
+commit 9eb7739a0fca4c6990fe966cb8b87b1930f7193a, `styles/isometric-picture-book/STYLE.md`
+License: MIT. Copyright the upstream authors.
+Changes by Mosio: Rebuilt as a code-drawn 2D canvas in true isometric with a painter's sort, a deterministic queue simulation and Latin serif lettering in place of Chinese type, without the voice, subtitle plate, sound or the frame-by-frame motion checker.
+
+## memphis-diorama
+
+lemo-opuscar film styles
+https://github.com/lemomo-ai/lemo-opuscar
+commit 9eb7739a0fca4c6990fe966cb8b87b1930f7193a, `styles/memphis-diorama/STYLE.md`
+License: MIT. Copyright the upstream authors.
+Changes by Mosio: Mosio rebuilt the 3D diorama as a layered 2D SVG model (patterns, hard shadows, halftone, a circular-mask night wave) with Indonesian type, brand tokens and registry fonts.
+
 ## pixel-diorama
 
 lemo-opuscar film styles
@@ -468,6 +508,14 @@ Changes by Mosio: rewritten as a style guide and beat plan with an original exam
 
 Original Mosio recipe. License: MIT. Copyright Mosio.
 
+## printed-long-take
+
+lemo-opuscar film styles
+https://github.com/lemomo-ai/lemo-opuscar
+commit 9eb7739a0fca4c6990fe966cb8b87b1930f7193a, `styles/printed-long-take/STYLE.md`
+License: MIT. Copyright the upstream authors.
+Changes by Mosio: Mosio rebuilt the 3D scratchboard world as a layered 2D parallax print (SVG knife-cut marks, one red, a peeled sheet) with Indonesian type, brand tokens and registry fonts.
+
 ## rapid-minigames
 
 lemo-opuscar film styles
@@ -631,6 +679,62 @@ https://github.com/zenstory-ai/video-recap-skills
 commit 36bd3ee860c9e17d09c5c2c713adde30162fdaed, `skills/video-recap/references/packaging.md`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten as a style guide and beat plan with an original example.
+
+## stickman-balok
+
+A9 Voxel Sandbox
+https://github.com/kaomei/stickman-video-director
+commit 0aea50274be6cb2b799a3a4e28ba7c680b8d8d8a, `skills/directing-stickman-videos/references/a9-voxel-sandbox.md`
+License: MIT. Copyright the upstream authors.
+Changes by Mosio: Mosio replaced the video-model workflow with code drawing rules (flat orthographic blocks and a rod-and-cube lead in SVG), added brand tokens and an overlay type layer.
+
+## stickman-karet
+
+A7 Rubber Hose Animation
+https://github.com/kaomei/stickman-video-director
+commit 0aea50274be6cb2b799a3a4e28ba7c680b8d8d8a, `skills/directing-stickman-videos/references/rubber-hose.md`
+License: MIT. Copyright the upstream authors.
+Changes by Mosio: Mosio replaced the video-model pipeline with SVG drawing: thin single-stroke figure with elastic limbs, inked and painted set, and springy keyframed acting.
+
+## stickman-lanskap
+
+A8 hand-painted landscape style
+https://github.com/kaomei/stickman-video-director
+commit 0aea50274be6cb2b799a3a4e28ba7c680b8d8d8a, `skills/directing-stickman-videos/references/a8-production-guide.md`
+License: MIT. Copyright the upstream authors.
+Changes by Mosio: Mosio replaced the image-model pipeline with SVG drawing rules, re-expressed the painted look as flat shapes with a seeded grain filter, and added an overlay-only type layer.
+
+## stickman-meme
+
+B6 Meme Story Animation
+https://github.com/kaomei/stickman-video-director
+commit 0aea50274be6cb2b799a3a4e28ba7c680b8d8d8a, `skills/directing-stickman-videos/references/b6-dynamic-meme.md`
+License: MIT. Copyright the upstream authors.
+Changes by Mosio: Mosio replaced the painted-asset and rig pipeline with SVG drawing rules (hand-written head paths, tapered ink limbs, seeded paint grain), kept the camera, acting and caption rules, and mapped colours to brand tokens.
+
+## stickman-mitos
+
+B8 Greek Mythology
+https://github.com/kaomei/stickman-video-director
+commit 0aea50274be6cb2b799a3a4e28ba7c680b8d8d8a, `skills/directing-stickman-videos/references/b8-greek-mythology.md`
+License: MIT. Copyright the upstream authors.
+Changes by Mosio: Mosio translated the Chinese art direction, replaced the image and runtime pipeline with SVG cel drawing rules, kept the shot, layer and contact rules, and mapped colours to brand tokens.
+
+## stickman-piksel
+
+B7 Pixel Theater
+https://github.com/kaomei/stickman-video-director
+commit 0aea50274be6cb2b799a3a4e28ba7c680b8d8d8a, `skills/directing-stickman-videos/references/b7-pixel-theater.md`
+License: MIT. Copyright the upstream authors.
+Changes by Mosio: Mosio replaced the Python renderer with a canvas pixel grid, kept the measured body, type and caption rules, dropped voice and music, and mapped colours to brand tokens.
+
+## transit-map
+
+lemo-opuscar film styles
+https://github.com/lemomo-ai/lemo-opuscar
+commit 9eb7739a0fca4c6990fe966cb8b87b1930f7193a, `styles/transit-map/STYLE.md`
+License: MIT. Copyright the upstream authors.
+Changes by Mosio: Mosio rebuilt the WebGL paper-and-camera render as a 2D SVG sheet with a CSS perspective tilt and a blurred-copy depth of field, with an invented demo network, Indonesian type, brand tokens and registry fonts.
 
 ## two-ink-print
 
@@ -988,7 +1092,7 @@ Original Mosio recipe. License: MIT. Copyright Mosio.
 
 ## Fonts
 
-The examples embed open fonts (SIL Open Font License 1.1 or Apache-2.0): Inter, Poppins, IBM Plex Mono, Space Grotesk, Playfair Display, Archivo Black, Caveat, Oswald, Noto Sans, Cormorant Garamond, Fredoka, Patrick Hand, Libre Baskerville, VT323, IM Fell English, Limelight, Bebas Neue, Special Elite, Press Start 2P, Permanent Marker, Montserrat, Bangers, Instrument Serif, Archivo and Fraunces. Copyright their authors.
+The examples embed open fonts (SIL Open Font License 1.1 or Apache-2.0): Inter, Poppins, IBM Plex Mono, Space Grotesk, Playfair Display, Archivo Black, Caveat, Oswald, Noto Sans, Cormorant Garamond, Fredoka, Patrick Hand, Libre Baskerville, VT323, IM Fell English, Limelight, Bebas Neue, Special Elite, Press Start 2P, Permanent Marker, Montserrat, Bangers, Instrument Serif, Archivo, Fraunces, Abril Fatface, Baloo 2, Bungee, Cinzel, DM Mono, Gelasio, Kalam, Lora, Newsreader, Nunito, Rubik and Source Serif 4. Copyright their authors.
 
 ## MIT License terms
 
