@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/usemosio/mosio-packs/main/directory/schema.json",
+  "title": "Mosio community registry directory (registries.json)",
+  "type": "object",
+  "required": ["registries"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "registries": {
+      "type": "object",
+      "description": "Namespace (@ then a-z, 0-9, -) to entry. @mosio, @gfonts, @local, @official and @admin (and a few more, see directory/README.md) are reserved.",
+      "propertyNames": { "pattern": "^@[a-z0-9][a-z0-9-]{0,31}$" },
+      "additionalProperties": { "$ref": "#/$defs/entry" }
+    }
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "required": ["url", "homepage", "author", "description", "license", "added", "revoked"],
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^https://[^\\s?#]+$",
+          "description": "https folder that holds registry.json and <name>.json. Usable as-is as a value in ~/.mosio/registries.json."
+        },
+        "homepage": { "type": "string", "pattern": "^https://[^\\s]+$" },
+        "author": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "description": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "license": { "type": "string", "minLength": 1, "maxLength": 60, "description": "SPDX id of the registry's default licence." },
+        "added": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "revoked": {
+          "oneOf": [
+            { "type": "null" },
+            {
+              "type": "object",
+              "required": ["reason", "date"],
+              "additionalProperties": false,
+              "properties": {
+                "reason": { "type": "string", "minLength": 1, "maxLength": 500 },
+                "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

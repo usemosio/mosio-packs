@@ -1,0 +1,51 @@
+name: Report a registry or item
+description: Report a community registry, or one item in it, that breaks the directory rules (licence, malware, abuse, impersonation, broken).
+title: "[report] "
+labels: ["registry-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for a registry listed in `directory/registries.json`, or an item inside one.
+        Do not post secrets or private data. For a security problem that should not be public, use the repository's private security advisory instead.
+  - type: input
+    id: namespace
+    attributes:
+      label: Namespace
+      description: The registry namespace, for example `@sekolahku`.
+      placeholder: "@sekolahku"
+    validations:
+      required: true
+  - type: input
+    id: item
+    attributes:
+      label: Item
+      description: The item name, for example `blueprint`. Leave empty to report the whole registry.
+      placeholder: blueprint
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong
+      options:
+        - Licence missing, wrong or not allowed
+        - Copyright or trademark
+        - Harmful or deceptive content
+        - Impersonation
+        - Registry is down or serves invalid data
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: What is wrong, in a few sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Links, the output of `mosio registry validate <url> --json`, or the original source.
+    validations:
+      required: true
