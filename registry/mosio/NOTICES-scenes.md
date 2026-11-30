@@ -799,6 +799,13 @@ defaults, interactions play as timed sequences.
 
 24 blocks are original work of usemosio/blocks (MIT, see LICENSE), tag `mosio-original`: `beat-title-cards`, `before-after-wipe`, `bundle-builder`, `focus-pull-headline`, `glass-price-card`, `hud-viewfinder`, `infinite-zoom-words`, `loyalty-stamp-card`, `open-sign-flip`, `order-tracker`, `payment-methods-row`, `product-callouts`, `product-grid-reveal`, `qr-pay-scan`, `rating-summary`, `receipt-print`, `review-card-stack`, `scroll-menu-phone`, `split-screen-compare`, `stat-trio`, `step-explainer`, `store-location-pin`, `variant-picker`, `voucher-ticket`.
 
+## Camera examples
+
+`camera-earth-zoom-map`, `camera-diagram-tour`, `camera-zoom-through`, `camera-ken-burns` and `camera-trace-route` are original
+Mosio scenes (MIT), written for the built-in camera. Their maps and illustrations are hand-drawn outlines made for the
+scenes, not survey data or photographs, and their text is original. They use the `@mosio` fonts Fraunces and Inter
+(SIL OFL 1.1) through `registryDependencies`.
+
 ## Not included
 
 - GSAP is loaded from its CDN by each block at render time and is not part of this repository.

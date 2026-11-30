@@ -2792,6 +2792,59 @@
       "license": "MIT"
     },
     {
+      "name": "camera-diagram-tour",
+      "type": "mosio:scene",
+      "title": "Camera Diagram Tour",
+      "description": "A camera tour across a four-step process diagram: the view moves to each step in turn and holds long enough to read it (hold auto), then pulls back to the whole diagram. Good for how-it-works explainers and lessons.",
+      "tags": [
+        "camera",
+        "tour",
+        "diagram",
+        "process",
+        "steps",
+        "education",
+        "explainer",
+        "mosio-original"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "camera-earth-zoom-map",
+      "type": "mosio:scene",
+      "title": "Camera Earth Zoom Map",
+      "description": "An earth-zoom from a world map to one city: the camera pulls through the region and lands on Jakarta, then a label holds on screen long enough to read. A simplified hand-drawn map. Good for geography, history and travel stories.",
+      "tags": [
+        "camera",
+        "earth-zoom",
+        "map",
+        "geography",
+        "education",
+        "storytelling",
+        "mosio-original"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "camera-ken-burns",
+      "type": "mosio:scene",
+      "title": "Camera Ken Burns",
+      "description": "A slow ken-burns push over an archive-style print on a paper mat, with a plate number and a caption. The print is a drawn harbour illustration made for this example, not a photograph. Good for histories, family stories and museum-style pieces.",
+      "tags": [
+        "camera",
+        "ken-burns",
+        "archive",
+        "still",
+        "history",
+        "caption",
+        "storytelling",
+        "mosio-original"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
       "name": "camera-lens",
       "type": "mosio:scene",
       "title": "Camera Lens",
@@ -2806,6 +2859,45 @@
         "webgl",
         "adapted",
         "filters"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "camera-trace-route",
+      "type": "mosio:scene",
+      "title": "Camera Trace Route",
+      "description": "The camera follows a ship along an SVG trade route across a simplified map, port labels opening as it passes, over a parallax sea and cloud layers. A hand-drawn map. Good for trade, migration and exploration stories.",
+      "tags": [
+        "camera",
+        "trace",
+        "route",
+        "map",
+        "trade",
+        "history",
+        "parallax",
+        "education",
+        "storytelling",
+        "mosio-original"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "camera-zoom-through",
+      "type": "mosio:scene",
+      "title": "Camera Zoom Through",
+      "description": "A scale story, from a cell to its nucleus to DNA: two zoom-through dives, each ending when the next level fills the frame and already holds the next scene, with a label held at each level. Schematic, not to scale. Good for science and how-small-is-small lessons.",
+      "tags": [
+        "camera",
+        "zoom-through",
+        "scale",
+        "biology",
+        "cell",
+        "dna",
+        "education",
+        "storytelling",
+        "mosio-original"
       ],
       "version": "1.0.0",
       "license": "MIT"
