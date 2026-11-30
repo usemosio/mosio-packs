@@ -25,3 +25,7 @@ Every pack is published together with its own license and notice files, taken fr
 - ONNX Runtime: [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime), MIT; the official NuGet package is redistributed unmodified with its `LICENSE` and `ThirdPartyNotices.txt`.
 
 Model and runtime releases attach a `*-LICENSE.txt` and `*-NOTICE.txt` next to the file. All files are redistributed byte for byte as published by their sources. Rights remain with the original authors; check the license of an item before reusing it outside the Mosio engine.
+
+## Community registry directory
+
+Third-party registries are listed in [`directory/`](directory/README.md), added by pull request and checked by CI.

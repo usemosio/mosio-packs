@@ -1,0 +1,109 @@
+name: directory
+
+on:
+  pull_request:
+    paths:
+      - "directory/**"
+      - "scripts/directory_*.py"
+      - "tests/**"
+      - ".github/workflows/directory.yml"
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: directory-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Unit tests
+        run: python3 -I -m unittest discover -s tests -v
+
+      - name: Check directory/registries.json
+        run: python3 scripts/directory_check.py directory/registries.json
+
+      - name: Select registries to validate
+        id: select
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            git show "origin/${{ github.base_ref }}:directory/registries.json" > "$RUNNER_TEMP/old.json" 2>/dev/null || echo '{}' > "$RUNNER_TEMP/old.json"
+          else
+            echo '{}' > "$RUNNER_TEMP/old.json"
+          fi
+          python3 scripts/directory_check.py directory/registries.json --changed-since "$RUNNER_TEMP/old.json" > "$RUNNER_TEMP/selected.tsv"
+          echo "count=$(wc -l < "$RUNNER_TEMP/selected.tsv")" >> "$GITHUB_OUTPUT"
+          cat "$RUNNER_TEMP/selected.tsv"
+
+      - uses: actions/setup-node@v4
+        if: steps.select.outputs.count != '0'
+        with:
+          node-version: "22"
+
+      - name: Install the Mosio CLI
+        id: cli
+        if: steps.select.outputs.count != '0'
+        continue-on-error: true
+        run: |
+          npm i -g @usemosio/cli@next
+          if mosio registry validate --help >/dev/null 2>&1; then
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::The published Mosio CLI has no 'registry validate' yet; skipping registry validation."
+          fi
+
+      - name: Validate registries (mosio registry validate)
+        if: steps.select.outputs.count != '0' && steps.cli.outputs.available == 'true'
+        run: |
+          failed=0
+          while IFS=$'\t' read -r ns url; do
+            [ -n "$ns" ] || continue
+            echo "::group::validate $ns"
+            if mosio registry validate "$url" --json > "$RUNNER_TEMP/validate.json"; then
+              echo "ok: $ns"
+            else
+              cat "$RUNNER_TEMP/validate.json" || true
+              echo "::error title=registry $ns failed validation::see the problems list in the log"
+              failed=1
+            fi
+            echo "::endgroup::"
+          done < "$RUNNER_TEMP/selected.tsv"
+          if [ "$failed" = 1 ] && [ "${{ github.event_name }}" = "pull_request" ]; then
+            exit 1
+          fi
+          # On the daily run a third party's broken registry is reported, not a red build of this repository.
+
+      - name: Build the merged index
+        run: python3 scripts/directory_index.py --directory directory/registries.json --out out
+
+      - name: Upload the index
+        uses: actions/upload-artifact@v4
+        continue-on-error: true # the org artifact quota has been full before
+        with:
+          name: directory-index
+          path: out/r
+          retention-days: 14
+
+  # TODO(later, disabled): render stills of community scenes in a sandbox WITHOUT network access, so a scene
+  # cannot phone home or probe the CI runner. Plan: for each changed registry, download its items as plain data
+  # (this job, with network), copy them into an E2B sandbox that has networking turned off, run
+  # `mosio add @ns/<scene>` + `mosio render --still` there, and attach the stills to the PR as an artifact.
+  # Needs an E2B key as a repository secret and a decision on per-PR cost limits. Not implemented.
+  render-stills:
+    if: false
+    needs: check
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "not implemented"
