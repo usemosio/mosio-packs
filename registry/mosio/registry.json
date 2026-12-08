@@ -4,7 +4,7 @@
   "homepage": "https://mosio.me",
   "items": [
     {
-      "name": "anatomi-iso",
+      "name": "isometric-anatomy",
       "type": "mosio:recipe",
       "title": "Isometric anatomy",
       "description": "A precise isometric drawing of one real machine on near-white paper, with thin ink lines, a live readout and an exploded view. Good for explainers and how-tos.",
@@ -17,10 +17,10 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "angka-capaian",
+      "name": "number-charts",
       "type": "mosio:recipe",
       "title": "Numbers and charts",
       "description": "A big number counts up, bars grow and a percent ring fills. Good for business milestones, channel stats and data-led lessons.",
@@ -33,7 +33,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "archive-lighttable",
@@ -204,7 +204,7 @@
       "version": "1.0.0"
     },
     {
-      "name": "chat-testimoni",
+      "name": "chat-testimonial",
       "type": "mosio:recipe",
       "title": "Chat testimonial",
       "description": "A message typed letter by letter in a chat bubble, a reply, then stars and a call to action. Good for customer reviews, viewer comments and student messages.",
@@ -217,7 +217,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "circuit-board",
@@ -327,7 +327,7 @@
       "version": "1.1.0"
     },
     {
-      "name": "dasbor-iklan",
+      "name": "metrics-dashboard",
       "type": "mosio:recipe",
       "title": "Metrics dashboard",
       "description": "A dark dashboard: a metric drops in red, cards pop in, then numbers count up and a chart line draws. Good for ad services, creator channel reports and data classes.",
@@ -340,7 +340,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "data-infographic",
@@ -436,7 +436,7 @@
       "version": "1.0.0"
     },
     {
-      "name": "dok-kinetik",
+      "name": "kinetic-documentary",
       "type": "mosio:recipe",
       "title": "Kinetic documentary",
       "description": "A black-and-white archive documentary with one red: words appear as spoken, photo prints, windows and instant photos. Good for business stories, history and essays.",
@@ -449,7 +449,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "name": "editorial-paper",
@@ -499,7 +499,7 @@
       "version": "1.1.1"
     },
     {
-      "name": "etalase-hp",
+      "name": "phone-showcase",
       "type": "mosio:recipe",
       "title": "Phone showcase",
       "description": "One phone on a pastel backdrop: the camera moves into the screen, cards float out, notifications arrive and numbers rise. Good for online shops, apps and creators.",
@@ -512,10 +512,10 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "explainer-isometrik",
+      "name": "isometric-explainer",
       "type": "mosio:recipe",
       "title": "Isometric explainer",
       "description": "An isometric stage that changes each beat: the problem piles up, time runs out, then the solution lands. Widescreen; good for explainers, online classes and video sites.",
@@ -528,7 +528,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "flash-sale",
@@ -591,7 +591,7 @@
       "version": "1.1.0"
     },
     {
-      "name": "halaman-produk",
+      "name": "product-page",
       "type": "mosio:recipe",
       "title": "Product page",
       "description": "A review laid out like a product page: the speaker steps out of a footage card, bold titles, thin line drawings and word pills. Good for app, tool and book reviews.",
@@ -604,7 +604,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "name": "halftone-dossier",
@@ -729,7 +729,7 @@
       "version": "1.0.0"
     },
     {
-      "name": "jendela-ilmu",
+      "name": "knowledge-window",
       "type": "mosio:recipe",
       "title": "Knowledge window",
       "description": "A full face gives way to glowing dark cards as the speaker shrinks to a round avatar, with subtitles throughout. Good for teachers, educators, reviews and businesses.",
@@ -742,10 +742,10 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "kanvas-tanpa-putus",
+      "name": "endless-canvas",
       "type": "mosio:recipe",
       "title": "Endless canvas",
       "description": "One unbroken camera move over a dark canvas, following a glowing line from step to step. Good for service flows, tutorials and processes.",
@@ -758,10 +758,10 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "kata-latar",
+      "name": "word-behind",
       "type": "mosio:recipe",
       "title": "Word behind",
       "description": "A soft lavender room, a giant word behind the speaker's head, a serif word struck out in red and a profile card. Good for creators, classes, shops and to-camera stories.",
@@ -773,10 +773,10 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "kata-meletup",
+      "name": "popping-words",
       "type": "mosio:recipe",
       "title": "Popping words",
       "description": "Comic captions of 1-2 words bounce over a talking head, each page a new neon colour, with a hook and progress bar. Good for reactions, challenges and entertainment.",
@@ -788,10 +788,10 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "kata-sorot",
+      "name": "spotlight-words",
       "type": "mosio:recipe",
       "title": "Spotlight words",
       "description": "Bold uppercase captions of 2-3 words over a talking head, the spoken word lit, a two-line hook on top and a progress bar. Good for creators, classes, tips and businesses.",
@@ -803,10 +803,10 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "kepala-bicara-split",
+      "name": "split-talking-head",
       "type": "mosio:recipe",
       "title": "Split talking head",
       "description": "A talking head at 110% on a warm black stage, word-by-word captions and a split with springy window, chip and card panels. Good for creators, teachers and businesses.",
@@ -819,10 +819,10 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "kertas-taktil",
+      "name": "tactile-paper",
       "type": "mosio:recipe",
       "title": "Tactile paper",
       "description": "Newspaper on maroon ground that unfolds and turns like pages, stepped stop-motion moves and a face behind the page. Good for stories, history and education.",
@@ -835,10 +835,10 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
-      "name": "ketik-jadi-produk",
+      "name": "typed-into-product",
       "type": "mosio:recipe",
       "title": "Typed into product",
       "description": "A request is typed and sent, then answered by cards, a price and a running process, with a gentle push-in. Good for selling over chat, services and creators.",
@@ -851,7 +851,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "kinetic-type",
@@ -902,7 +902,7 @@
       "version": "1.1.1"
     },
     {
-      "name": "kolase-arsip",
+      "name": "archive-collage",
       "type": "mosio:recipe",
       "title": "Archive collage",
       "description": "A newsprint collage: sticker-outlined archive cutouts, bold serif headlines, one blue circle per beat and stepped motion. Good for explainers and business histories.",
@@ -915,10 +915,10 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "kolase-merah",
+      "name": "red-collage",
       "type": "mosio:recipe",
       "title": "Red collage",
       "description": "A black-and-white speaker, one giant glowing red word behind the head and three heavy lines slammed in below the face. Good for creators, coaches, classes and promos.",
@@ -931,10 +931,10 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "komik-hitam",
+      "name": "black-blob-comic",
       "type": "mosio:recipe",
       "title": "Black blob comic",
       "description": "A hand-drawn comic on a white stage: a black dot-eyed worker carries, sorts and bridges one idea per scene. Good for explaining processes and tips.",
@@ -947,10 +947,10 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "layout-berubah",
+      "name": "shifting-layout",
       "type": "mosio:recipe",
       "title": "Shifting layout",
       "description": "A face box that changes shape: zoom, split screen, a small card below. Dark grid, colour chips, red stamps, an old name struck out. Good for creators, shops and classes.",
@@ -963,7 +963,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "lidar-survey",
@@ -1011,7 +1011,7 @@
       "version": "1.1.0"
     },
     {
-      "name": "maskot-piksel",
+      "name": "pixel-mascot",
       "type": "mosio:recipe",
       "title": "Pixel mascot",
       "description": "Grid paper, icon tiles with moving pixel mascots, a big yellow card in pixel type and a terminal panel tagged T01. Good for new menus, apps and creators.",
@@ -1024,7 +1024,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "maths-plane",
@@ -1151,7 +1151,7 @@
       "version": "1.1.0"
     },
     {
-      "name": "orbit-kartu",
+      "name": "orbiting-cards",
       "type": "mosio:recipe",
       "title": "Orbiting cards",
       "description": "Photo cards circle the speaker, passing behind the head and across the chest, with a two-line title on top. Good for creators, classes, portfolios and businesses.",
@@ -1164,7 +1164,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "panel-breakout",
@@ -1258,7 +1258,7 @@
       "version": "1.0.0"
     },
     {
-      "name": "peluncuran-aplikasi",
+      "name": "app-launch",
       "type": "mosio:recipe",
       "title": "App launch",
       "description": "The problem is struck out, an app window slides in, a cursor clicks and a number rises. Good for app launches, creators' digital products and feature tutorials.",
@@ -1271,10 +1271,10 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "pesan-kilat",
+      "name": "instant-order",
       "type": "mosio:recipe",
       "title": "Instant order",
       "description": "A request is typed, the camera dives at the button, the result appears and quick proof cuts follow. Good for custom orders, services and \"you asked, I made it\" content.",
@@ -1287,7 +1287,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "pictogram-motion",
@@ -1367,7 +1367,7 @@
       "version": "1.0.0"
     },
     {
-      "name": "podcast-kertas",
+      "name": "paper-podcast",
       "type": "mosio:recipe",
       "title": "Paper podcast",
       "description": "The speaker's face as it is, two-tier captions on a navy card, paper props, instant photos and handwriting beside the face. Good for podcasts, stories, creators and classes.",
@@ -1379,7 +1379,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "poster-kinetic",
@@ -1460,7 +1460,7 @@
       "version": "1.1.0"
     },
     {
-      "name": "recap-panggung",
+      "name": "stage-recap",
       "type": "mosio:recipe",
       "title": "Stage recap",
       "description": "16:9 footage in a gold-lined window over its blurred copy, a hook headline, name tag, data cards, quotes and glowing subtitles. Good for stories and recaps.",
@@ -1472,7 +1472,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "rubber-hose",
@@ -1491,7 +1491,7 @@
       "version": "1.1.0"
     },
     {
-      "name": "sampul-majalah",
+      "name": "magazine-cover",
       "type": "mosio:recipe",
       "title": "Magazine cover",
       "description": "The speaker becomes a magazine cover: a giant masthead behind the head, an issue line, cover lines and a barcode. Good for businesses, creators, profiles and stories.",
@@ -1504,7 +1504,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "satellite-briefing",
@@ -1644,9 +1644,9 @@
       "version": "1.1.0"
     },
     {
-      "name": "stickman-balok",
+      "name": "stickman-block",
       "type": "mosio:recipe",
-      "title": "Stickman balok",
+      "title": "Block stickman",
       "description": "A white cube-headed stick figure runs through a world of flat orthographic blocks, works a lever and crosses a drawbridge in one readable shot. Good for how-it-works demos, game-like lessons and playful stories.",
       "tags": [
         "edukasi",
@@ -1657,10 +1657,10 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "stickman-garis",
+      "name": "stickman-line",
       "type": "mosio:recipe",
       "title": "Line stickman",
       "description": "Pen-line stickmen on faint grid paper with big expressions, red and yellow hand-drawn props and handwritten titles. Good for education, tips and stories.",
@@ -1673,10 +1673,10 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "stickman-hangat",
+      "name": "stickman-warm",
       "type": "mosio:recipe",
       "title": "Warm stickman",
       "description": "A white-bodied stickman in a colourful 2D cartoon world, a new place each scene, warm light. Good for stories, customer stories and daily content.",
@@ -1689,12 +1689,12 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "stickman-karet",
+      "name": "stickman-rubber",
       "type": "mosio:recipe",
-      "title": "Stickman karet",
+      "title": "Rubber stickman",
       "description": "A hair-thin stickman with elastic limbs acts a small slapstick gag in a hand-inked 1930s set painted in sage, plaster and ivory. Good for story gags, product punchlines and gentle lessons.",
       "tags": [
         "cerita",
@@ -1705,10 +1705,10 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "stickman-klasik",
+      "name": "stickman-classic",
       "type": "mosio:recipe",
       "title": "Classic stickman",
       "description": "Bold even-line stickmen on a plain white canvas, big block-letter titles and punchy red and blue props. Good for education, tips and stories.",
@@ -1721,12 +1721,12 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "stickman-lanskap",
+      "name": "stickman-landscape",
       "type": "mosio:recipe",
-      "title": "Stickman lanskap",
+      "title": "Landscape stickman",
       "description": "A thin-line figure with a plain ivory face works inside hand-painted anime-style landscapes: cobalt sky, turquoise distance, gouache grain and hard-edged shadows. Good for calm stories, craft lessons and gentle character pieces.",
       "tags": [
         "cerita",
@@ -1737,7 +1737,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "stickman-meme",
@@ -1756,9 +1756,9 @@
       "version": "1.0.0"
     },
     {
-      "name": "stickman-mitos",
+      "name": "stickman-myth",
       "type": "mosio:recipe",
-      "title": "Stickman mitos",
+      "title": "Myth stickman",
       "description": "Expressive cartoon characters in dark-brown contours and grouped cel shading act out a Greek myth in layered, directionally lit worlds, with every cut adding one visible fact. Good for myths, legends and history told as stories.",
       "tags": [
         "cerita",
@@ -1769,7 +1769,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "stickman-noir",
@@ -1788,9 +1788,9 @@
       "version": "1.0.0"
     },
     {
-      "name": "stickman-piksel",
+      "name": "stickman-pixel",
       "type": "mosio:recipe",
-      "title": "Stickman piksel",
+      "title": "Pixel stickman",
       "description": "A white pixel-art stick courier with a cap and satchel faces a three-way choice, presses a button and crosses a bridge, ending on a typed pixel reflection. Good for game-like stories, choice-and-consequence lessons and occupational vignettes.",
       "tags": [
         "cerita",
@@ -1801,7 +1801,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "stickman-presenter",
@@ -1820,7 +1820,7 @@
       "version": "1.0.0"
     },
     {
-      "name": "stickman-purba",
+      "name": "stickman-stone-age",
       "type": "mosio:recipe",
       "title": "Stone Age stickman",
       "description": "Stone Age dark comedy: expressive white-headed stickmen in spotted hides, caves and earthy plains, a campfire. Good for funny ad stories and education.",
@@ -1833,10 +1833,10 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "stickman-sejarah",
+      "name": "stickman-history",
       "type": "mosio:recipe",
       "title": "History stickman",
       "description": "A history cartoon: short-necked white-headed stickmen with expressive faces, period costume and cel-shaded worlds. Good for business origin stories and history lessons.",
@@ -1849,10 +1849,10 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "stickman-sinematik",
+      "name": "stickman-cinematic",
       "type": "mosio:recipe",
       "title": "Cinematic stickman",
       "description": "A stickman in a red beanie and yellow shirt in full-colour worlds: valleys, canyons, peaks, filmic light and depth. Good for journey stories, motivation and promos.",
@@ -1865,7 +1865,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "stickman-studio",
@@ -1916,7 +1916,7 @@
       "version": "1.0.0"
     },
     {
-      "name": "stickman-warna",
+      "name": "stickman-color",
       "type": "mosio:recipe",
       "title": "Coloured stickman",
       "description": "Soft-coloured hand drawing on warm paper: a round-headed stickman, coloured rooms, handwritten titles and subtitles on an ivory label. Good for tips and education.",
@@ -1929,10 +1929,10 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "stiker-ceria",
+      "name": "cheerful-stickers",
       "type": "mosio:recipe",
       "title": "Cheerful stickers",
       "description": "Flat bright colours, cards and price tags that pop like stickers, a cute mascot and a toggle that lights the screen. Good for service promos, new menus and creators.",
@@ -1945,10 +1945,10 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "studio-tenang",
+      "name": "calm-studio",
       "type": "mosio:recipe",
       "title": "Calm studio",
       "description": "A calm studio look: light paper, indigo accent and a violet-green gradient, soft rise-ins, a centred speaker and full-screen step cards. Good for tutorials and classes.",
@@ -1961,10 +1961,10 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
-      "name": "subtitle-sinema",
+      "name": "cinema-subtitles",
       "type": "mosio:recipe",
       "title": "Cinema subtitles",
       "description": "Letterboxed footage, a calligraphic title seal, narration on ivory paper cards only while the narrator speaks, dialogue in white. Good for stories and recaps.",
@@ -1976,7 +1976,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "swiss-grid",
@@ -2105,7 +2105,7 @@
       "version": "1.0.0"
     },
     {
-      "name": "ui-sinematik",
+      "name": "cinematic-ui",
       "type": "mosio:recipe",
       "title": "Cinematic UI",
       "description": "Your app filmed like a movie: steep close-ups floating in black, a razor-thin focus and a slow drifting camera, then one line and a still logo. Good for apps.",
@@ -2118,7 +2118,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "ukiyoe",
@@ -3920,7 +3920,7 @@
         "social-proof",
         "commerce"
       ],
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "MIT"
     },
     {
@@ -16259,7 +16259,7 @@
         "mosio-recipe",
         "commerce"
       ],
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "MIT"
     },
     {
@@ -16839,7 +16839,7 @@
         "data",
         "commerce"
       ],
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "MIT"
     },
     {

@@ -2,7 +2,7 @@
 
 These recipes adapt MIT or Apache-2.0 licensed upstream style material. Each upstream is credited below.
 
-## anatomi-iso
+## isometric-anatomy
 
 Anatomy (isometric figure skill)
 https://github.com/wheresryan22/anatomy
@@ -10,7 +10,7 @@ commit 1482e8469b0a9e0d8cc18ea2740a01423d29ae80, `SKILL.md`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten as a style guide and beat plan with an original example.
 
-## angka-capaian
+## number-charts
 
 Original Mosio recipe. License: MIT. Copyright Mosio.
 
@@ -126,7 +126,7 @@ commit 413a6bd6d78ebd3bdd5abaec9538a26867f890df, `styles/cel-anime-80s/STYLE.md`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten for one the timeline timeline, silent, brand tokens, vendor fonts, a roller-skater instead of a motorbike rider, 2D canvas and CSS 3D instead of live 3D (bloom as glows, CRT as CSS), plates and characters painted once.
 
-## chat-testimoni
+## chat-testimonial
 
 Original Mosio recipe. License: MIT. Copyright Mosio.
 
@@ -178,7 +178,7 @@ commit 413a6bd6d78ebd3bdd5abaec9538a26867f890df, `styles/dark-keynote/STYLE.md`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten for one the timeline timeline in 2D layers (no canvas engine), silent (sound palette and voice timing removed), brand tokens, vendor fonts (Inter, IBM Plex Mono), and the freeze, snap grid and put-away worked out as a full 15-second film.
 
-## dasbor-iklan
+## metrics-dashboard
 
 Original Mosio recipe. License: MIT. Copyright Mosio.
 
@@ -214,7 +214,7 @@ commit 6aeb1ba22913dbc75b3dea0f9e131cfa78422504, `styles/dev-console`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten for one the timeline timeline, silent, brand tokens (success green and selection blue become `--utama` and `--aksen`), vendor fonts (Inter and IBM Plex Mono instead of Noto Sans SC and JetBrains Mono), no animated blur.
 
-## dok-kinetik
+## kinetic-documentary
 
 Ghost editor recipes: Kinetic doc
 https://github.com/kurbaitaev/ghost-editor
@@ -238,11 +238,11 @@ commit 413a6bd6d78ebd3bdd5abaec9538a26867f890df, `styles/engraving/STYLE.md`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten for one the timeline timeline with an incremental Canvas 2D ink layer ported from the demo's burin engine, silent (no sound palette or voice timing), brand tokens, vendor fonts instead of Bodoni Moda and Pinyon Script, a new subject and Indonesian text.
 
-## etalase-hp
+## phone-showcase
 
 Original Mosio recipe. License: MIT. Copyright Mosio.
 
-## explainer-isometrik
+## isometric-explainer
 
 Original Mosio recipe. License: MIT. Copyright Mosio.
 
@@ -274,7 +274,7 @@ commit 413a6bd6d78ebd3bdd5abaec9538a26867f890df, `styles/glass-product/STYLE.md`
 License: MIT. Copyright LemoLab.
 Changes by Mosio: rewritten for one the timeline timeline, silent, brand tokens, vendor fonts (Inter in place of an ultra-thin grotesk), Canvas 2D views drawn once instead of live 3D transmission, a frosted slab without live blur, new fictional object and content.
 
-## halaman-produk
+## product-page
 
 Ghost editor recipes: Product page
 https://github.com/kurbaitaev/ghost-editor
@@ -362,7 +362,7 @@ commit 6aeb1ba22913dbc75b3dea0f9e131cfa78422504, `styles/isometric-stack`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten for one the timeline timeline without the kit runtime, slabs drawn as 2D isometric SVG instead of CSS 3D, the soft count without a blur filter, silent, brand tokens, vendor fonts (Inter, Space Grotesk, IBM Plex Mono for MiSans), a slab-shaped call-to-action button and closing mini stack added.
 
-## jendela-ilmu
+## knowledge-window
 
 talking-head-video
 https://github.com/Vibetool/talking-head-video
@@ -370,11 +370,11 @@ commit 5b46d7924ac18a6e1d1aead9be7b7c27d235153c, `assets/remotion/src/theme.tsx`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rebuilt from a component video framework components and an a video tool composite into one the timeline timeline in HTML; brand tokens; vendor fonts (Inter with a synthetic slant for the title face, Oswald for the condensed numbers, Noto Sans for subtitles) instead of the bundled CJK faces; Indonesian content; a painted stand-in for the footage; emoji icons and the other two card styles left out.
 
-## kanvas-tanpa-putus
+## endless-canvas
 
 Original Mosio recipe. License: MIT. Copyright Mosio.
 
-## kata-latar
+## word-behind
 
 claude-video-effects
 https://github.com/Vibha-Ramprakash/claude-video-effects
@@ -382,7 +382,7 @@ commit a6c05c5acfadbc6730b3a6dae0fde7b886eb2207, `scripts/fx.py`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rebuilt from per-frame Python image compositing into one the timeline timeline with HTML, SVG and CSS; brand tokens; vendor fonts (Inter, Playfair Display); a painted stand-in for the footage and `make_cutout` for the person mask; Indonesian pills and card; generic card with no app styling.
 
-## kata-meletup
+## popping-words
 
 claude-shorts caption presets (Bounce)
 https://github.com/AgriciDaniel/claude-shorts
@@ -390,7 +390,7 @@ commit a369fad9d84287edbb8fa3ab515f268e770f683b, `remotion/src/components/Bounce
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten as a style guide and beat plan with an original example.
 
-## kata-sorot
+## spotlight-words
 
 claude-shorts caption presets (Bold)
 https://github.com/AgriciDaniel/claude-shorts
@@ -398,7 +398,7 @@ commit a369fad9d84287edbb8fa3ab515f268e770f683b, `remotion/src/components/BoldCa
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten as a style guide and beat plan with an original example.
 
-## kepala-bicara-split
+## split-talking-head
 
 talking-head-editor
 https://github.com/griffinwooldridge/talking-head-editor
@@ -406,7 +406,7 @@ commit 9382aa31bd66a5c6b6a06a761b748cc513149647, `mg/kit/cine.css`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten as a style guide and beat plan with an original example.
 
-## kertas-taktil
+## tactile-paper
 
 ghost-editor (Tactile paper)
 https://github.com/kurbaitaev/ghost-editor
@@ -414,7 +414,7 @@ commit ce172726c36293722b08eb57b5b307d4f06389e8, `recipes/tactile-paper/house.js
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: the live 3D cylinder page fold rebuilt in 2D (clip-path and a shaded flap), the zoom blur faked with page copies, one the timeline timeline in a single HTML file with brand tokens and vendor fonts (Inter for the grotesque, Libre Baskerville and Playfair Display for print, IBM Plex Mono for JetBrains Mono); a painted stand-in for the speaker's footage; Indonesian content; the props generator, face tracking and the sound plan dropped.
 
-## ketik-jadi-produk
+## typed-into-product
 
 Original Mosio recipe. License: MIT. Copyright Mosio.
 
@@ -430,7 +430,7 @@ commit 413a6bd6d78ebd3bdd5abaec9538a26867f890df, `styles/kino-montage/STYLE.md`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten for one paused the timeline timeline, silent, brand tokens, vendor fonts (Oswald, Space Grotesk), stand-in photos painted in Canvas 2D instead of footage, and the demo's formats reduced to title package, map iris, vertical title, silence and result.
 
-## kolase-arsip
+## archive-collage
 
 herk-edit-kit style library (01 explainer collage; brand assets and example projects excluded)
 https://github.com/nateherkai/herk-edit-kit
@@ -438,7 +438,7 @@ commit 10511e5af86fc47756ea89803b397422e2d89284, `style-library/01-vox-explainer
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten as a style guide and beat plan with an original example.
 
-## kolase-merah
+## red-collage
 
 claude-video-effects red-collage
 https://github.com/Vibha-Ramprakash/claude-video-effects
@@ -446,7 +446,7 @@ commit a6c05c5acfadbc6730b3a6dae0fde7b886eb2207, `scripts/fx.py`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rebuilt from per-frame image compositing to SVG/CSS layers on one the timeline timeline, the segmentation replaced by Mosio's `make_cutout`, brand tokens, vendor fonts (Inter 800, IBM Plex Mono instead of Space Mono), painted stand-in room and person, four beats with Indonesian lines and jump-cut framing.
 
-## komik-hitam
+## black-blob-comic
 
 chengfeng-videocut-skills, comic SVG motion style (Apache-2.0; NOTICE: Copyright Agentchengfeng, see the repository's NOTICE.md)
 https://github.com/Agentchengfeng/chengfeng-videocut-skills
@@ -455,7 +455,7 @@ License: Apache-2.0. Copyright the upstream authors.
 Licensed under the Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0); the upstream NOTICE is kept above. Files changed by Mosio.
 Changes by Mosio: rewritten as a style guide and beat plan with an original example.
 
-## layout-berubah
+## shifting-layout
 
 video-agent-skill (reel-editor)
 https://github.com/sunithvs/video-agent-skill
@@ -496,7 +496,7 @@ commit 6aeb1ba22913dbc75b3dea0f9e131cfa78422504, `styles/manim-morph`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten for one the timeline timeline, silent, brand tokens (focus = main colour, input = accent, output green fixed), bundled Libre Baskerville, Playfair italic and IBM Plex Mono instead of the CJK and maths faces, new Indonesian example content, transform move written for core the timeline.
 
-## maskot-piksel
+## pixel-mascot
 
 lemo-mod style mods
 https://github.com/lemomo-ai/lemo-mod
@@ -564,7 +564,7 @@ commit 413a6bd6d78ebd3bdd5abaec9538a26867f890df, `styles/one-line/STYLE.md`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten for one the timeline timeline drawing a canvas ink layer, silent, brand tokens, vendor fonts, no hand shadows, a compact generated path instead of the source's drawing.
 
-## orbit-kartu
+## orbiting-cards
 
 claude-editing-skills orbit-reel
 https://github.com/artemnovitckii/claude-editing-skills
@@ -620,11 +620,11 @@ commit 6aeb1ba22913dbc75b3dea0f9e131cfa78422504, `styles/particle-field`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten for one the timeline timeline, silent, brand tokens, vendor fonts (Inter, Space Grotesk and IBM Plex Mono in place of Noto Sans SC and JetBrains Mono), dust as two drifting SVG layers instead of one tween per mote, the slow push on the dust field instead of the scenes, gradient halos and a painted haze instead of animated shadows and blur, the tag raised into the safe zone.
 
-## peluncuran-aplikasi
+## app-launch
 
 Original Mosio recipe. License: MIT. Copyright Mosio.
 
-## pesan-kilat
+## instant-order
 
 Original Mosio recipe. License: MIT. Copyright Mosio.
 
@@ -652,7 +652,7 @@ commit 2e20fb008b584f3927798f36f580401d75318600, `skills/video-to-shorts-skill/s
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten as a style guide and beat plan with an original example.
 
-## podcast-kertas
+## paper-podcast
 
 ghost-editor (RESULT, Face RESULT mode)
 https://github.com/kurbaitaev/ghost-editor
@@ -672,7 +672,7 @@ Changes by Mosio: rewritten for one seek-safe the timeline timeline (drop letter
 
 Original Mosio recipe. License: MIT. Copyright Mosio.
 
-## recap-panggung
+## stage-recap
 
 video-recap-skills
 https://github.com/zenstory-ai/video-recap-skills
@@ -680,7 +680,7 @@ commit 36bd3ee860c9e17d09c5c2c713adde30162fdaed, `skills/video-recap/references/
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten as a style guide and beat plan with an original example.
 
-## stickman-balok
+## stickman-block
 
 A9 Voxel Sandbox
 https://github.com/kaomei/stickman-video-director
@@ -688,7 +688,7 @@ commit 0aea50274be6cb2b799a3a4e28ba7c680b8d8d8a, `skills/directing-stickman-vide
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: Mosio replaced the video-model workflow with code drawing rules (flat orthographic blocks and a rod-and-cube lead in SVG), added brand tokens and an overlay type layer.
 
-## stickman-karet
+## stickman-rubber
 
 A7 Rubber Hose Animation
 https://github.com/kaomei/stickman-video-director
@@ -696,7 +696,7 @@ commit 0aea50274be6cb2b799a3a4e28ba7c680b8d8d8a, `skills/directing-stickman-vide
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: Mosio replaced the video-model pipeline with SVG drawing: thin single-stroke figure with elastic limbs, inked and painted set, and springy keyframed acting.
 
-## stickman-lanskap
+## stickman-landscape
 
 A8 hand-painted landscape style
 https://github.com/kaomei/stickman-video-director
@@ -712,7 +712,7 @@ commit 0aea50274be6cb2b799a3a4e28ba7c680b8d8d8a, `skills/directing-stickman-vide
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: Mosio replaced the painted-asset and rig pipeline with SVG drawing rules (hand-written head paths, tapered ink limbs, seeded paint grain), kept the camera, acting and caption rules, and mapped colours to brand tokens.
 
-## stickman-mitos
+## stickman-myth
 
 B8 Greek Mythology
 https://github.com/kaomei/stickman-video-director
@@ -720,7 +720,7 @@ commit 0aea50274be6cb2b799a3a4e28ba7c680b8d8d8a, `skills/directing-stickman-vide
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: Mosio translated the Chinese art direction, replaced the image and runtime pipeline with SVG cel drawing rules, kept the shot, layer and contact rules, and mapped colours to brand tokens.
 
-## stickman-piksel
+## stickman-pixel
 
 B7 Pixel Theater
 https://github.com/kaomei/stickman-video-director
@@ -752,7 +752,7 @@ commit 413a6bd6d78ebd3bdd5abaec9538a26867f890df, `styles/rubber-hose/STYLE.md`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten for one the timeline timeline with SVG hero, set and gate, sound and voice dropped, brand tokens, vendor fonts (Fredoka, IM Fell English, Poppins).
 
-## sampul-majalah
+## magazine-cover
 
 claude-video-effects cover-star
 https://github.com/Vibha-Ramprakash/claude-video-effects
@@ -832,7 +832,7 @@ commit ce172726c36293722b08eb57b5b307d4f06389e8, `recipes/step-deck/house.json`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten as a Mosio recipe with the brand token contract (navy, page, cream and blue fields mapped to brand tokens), vendor fonts in place of Inter Tight, Montserrat and the substituted serif, Indonesian example content, a painted stand-in for the footage and the cut-out, and the matte and still generators replaced by `make_cutout` and the user's own media.
 
-## stickman-garis
+## stickman-line
 
 stickman-video-director (B1 Minimal Line Art)
 https://github.com/kaomei/stickman-video-director
@@ -840,7 +840,7 @@ commit 7af3957dff97914b2d762fb248ee2427d7fca72c, `skills/directing-stickman-vide
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten as a style guide and beat plan with an original example.
 
-## stickman-hangat
+## stickman-warm
 
 stickman-video-director (A4 Cozy Storytelling)
 https://github.com/kaomei/stickman-video-director
@@ -848,7 +848,7 @@ commit 7af3957dff97914b2d762fb248ee2427d7fca72c, `skills/directing-stickman-vide
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten as a style guide and beat plan with an original example.
 
-## stickman-klasik
+## stickman-classic
 
 stickman-video-director (Style 1 Classic Minimalist)
 https://github.com/kaomei/stickman-video-director
@@ -872,7 +872,7 @@ commit 7af3957dff97914b2d762fb248ee2427d7fca72c, `skills/directing-stickman-vide
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten as a style guide and beat plan with an original example.
 
-## stickman-purba
+## stickman-stone-age
 
 stickman-video-director (A3 Prehistoric Hand-Drawn / Dark Comedy)
 https://github.com/kaomei/stickman-video-director
@@ -880,7 +880,7 @@ commit 7af3957dff97914b2d762fb248ee2427d7fca72c, `skills/directing-stickman-vide
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten as a style guide and beat plan with an original example.
 
-## stickman-sejarah
+## stickman-history
 
 stickman-video-director (A5 Historical Cartoon)
 https://github.com/kaomei/stickman-video-director
@@ -888,7 +888,7 @@ commit 7af3957dff97914b2d762fb248ee2427d7fca72c, `skills/directing-stickman-vide
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten as a style guide and beat plan with an original example.
 
-## stickman-sinematik
+## stickman-cinematic
 
 stickman-video-director (Style 2B Cinematic Story)
 https://github.com/kaomei/stickman-video-director
@@ -920,7 +920,7 @@ commit 7af3957dff97914b2d762fb248ee2427d7fca72c, `skills/directing-stickman-vide
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten as a style guide and beat plan with an original example.
 
-## stickman-warna
+## stickman-color
 
 stickman-video-director (B2 Colorful Hand-Drawn)
 https://github.com/kaomei/stickman-video-director
@@ -928,11 +928,11 @@ commit 7af3957dff97914b2d762fb248ee2427d7fca72c, `skills/directing-stickman-vide
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten as a style guide and beat plan with an original example.
 
-## stiker-ceria
+## cheerful-stickers
 
 Original Mosio recipe. License: MIT. Copyright Mosio.
 
-## studio-tenang
+## calm-studio
 
 claude-youtube-editor house style (brand.md)
 https://github.com/hassancs91/claude-youtube-editor
@@ -940,7 +940,7 @@ commit d490d718a1204114d562919229c772cc787c2fca, `brand.md`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten as a style guide and beat plan with an original example.
 
-## subtitle-sinema
+## cinema-subtitles
 
 video-recap-skills
 https://github.com/zenstory-ai/video-recap-skills
@@ -996,7 +996,7 @@ commit 413a6bd6d78ebd3bdd5abaec9538a26867f890df, `styles/tilt-shift/STYLE.md`
 License: MIT. Copyright the upstream authors.
 Changes by Mosio: rewritten for one the timeline timeline in 2D (three pre-blurred layers and masks instead of the live 3D depth-of-field post pass), silent, brand tokens, vendor fonts, painted stand-in miniature.
 
-## ui-sinematik
+## cinematic-ui
 
 dzhng skills: cinematic-shot
 https://github.com/dzhng/skills

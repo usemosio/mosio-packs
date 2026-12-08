@@ -437,7 +437,7 @@ SOFTWARE.
 
 ## stickman-video-director
 
-The `stickman-*` recipes (see `NOTICES`) adapt style direction from stickman-video-director, https://github.com/kaomei/stickman-video-director (MIT). The first twelve pin commit `7af3957dff97914b2d762fb248ee2427d7fca72c`; the later six (stickman-karet, stickman-lanskap, stickman-balok, stickman-meme, stickman-piksel, stickman-mitos) pin commit `0aea50274be6cb2b799a3a4e28ba7c680b8d8d8a`. Copyright (c) 2026 Stickman Video Director contributors. The MIT terms are the same as quoted under lemo-opuscar above.
+The `stickman-*` recipes (see `NOTICES`) adapt style direction from stickman-video-director, https://github.com/kaomei/stickman-video-director (MIT). The first twelve pin commit `7af3957dff97914b2d762fb248ee2427d7fca72c`; the later six (stickman-rubber, stickman-landscape, stickman-block, stickman-meme, stickman-pixel, stickman-myth) pin commit `0aea50274be6cb2b799a3a4e28ba7c680b8d8d8a`. Copyright (c) 2026 Stickman Video Director contributors. The MIT terms are the same as quoted under lemo-opuscar above.
 
 ## Other MIT libraries
 
