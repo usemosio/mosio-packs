@@ -29,3 +29,7 @@ Model and runtime releases attach a `*-LICENSE.txt` and `*-NOTICE.txt` next to t
 ## Community registry directory
 
 Third-party registries are listed in [`directory/`](directory/README.md), added by pull request and checked by CI.
+
+## `@gfonts` registry data
+
+`registry/gfonts/` is the data of the built-in `@gfonts` namespace of the engine: every [Google Fonts](https://github.com/google/fonts) family with a latin subset as a `mosio:font` item (`font-<kebab-family>.json`), an index (`registry.json`) and `manifest.json` (the pinned `google/fonts` commit, counts, every skipped family with its reason). Font files are not stored here: each face is a URL below `raw.githubusercontent.com/google/fonts/<commit>/` with its sha256 and size, and the licence text (OFL, Apache or UFL) is inline. Regenerate with `python3 -I scripts/gfonts/generate.py --sha <commit> --workdir <fresh dir>`; unchanged families are left as they are and changed ones get the next patch version. Reserved Font Names are kept unrenamed and listed per item.
