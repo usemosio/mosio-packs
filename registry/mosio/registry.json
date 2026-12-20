@@ -17,7 +17,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "number-charts",
@@ -33,7 +33,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "archive-lighttable",
@@ -48,7 +48,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "name": "art-deco",
@@ -169,7 +169,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "name": "cel-anime-80s",
@@ -449,7 +449,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.1.1"
+      "version": "1.1.2"
     },
     {
       "name": "editorial-paper",
@@ -512,7 +512,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "isometric-explainer",
@@ -528,7 +528,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "flash-sale",
@@ -758,7 +758,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "word-behind",
@@ -851,7 +851,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "kinetic-type",
@@ -1225,7 +1225,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "name": "papercut-red",
@@ -1287,7 +1287,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "pictogram-motion",
@@ -1442,7 +1442,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "rapid-minigames",
@@ -1657,7 +1657,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "stickman-line",
@@ -1673,7 +1673,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "stickman-warm",
@@ -1689,7 +1689,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "stickman-rubber",
@@ -1705,7 +1705,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "stickman-classic",
@@ -1721,7 +1721,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "stickman-landscape",
@@ -1737,7 +1737,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "stickman-meme",
@@ -1753,7 +1753,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "stickman-myth",
@@ -1769,7 +1769,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "stickman-noir",
@@ -1785,7 +1785,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "stickman-pixel",
@@ -1801,7 +1801,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "stickman-presenter",
@@ -1817,7 +1817,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "stickman-stone-age",
@@ -1833,7 +1833,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "stickman-history",
@@ -1849,7 +1849,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "stickman-cinematic",
@@ -1865,7 +1865,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "stickman-studio",
@@ -1881,7 +1881,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "stickman-survival",
@@ -1897,7 +1897,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "stickman-tv",
@@ -1913,7 +1913,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "stickman-color",
@@ -1929,7 +1929,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "cheerful-stickers",
@@ -2040,7 +2040,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "name": "tier-list",
@@ -2180,7 +2180,7 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "warm-notebook",
@@ -2240,7 +2240,7 @@
         "16:9",
         "9:16"
       ],
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "name": "woodcut",
