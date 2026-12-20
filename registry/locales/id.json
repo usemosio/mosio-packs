@@ -1,0 +1,582 @@
+{
+  "app-launch": {
+    "title": "Peluncuran aplikasi",
+    "description": "Masalahnya dicoret, jendela aplikasi meluncur masuk, kursor mengeklik, dan angka naik. Cocok untuk peluncuran aplikasi, produk digital kreator, dan tutorial fitur."
+  },
+  "archive-collage": {
+    "title": "Kolase arsip",
+    "description": "Kolase kertas koran: potongan arsip bertepi stiker, judul serif tebal, satu lingkaran biru tiap beat, dan gerak patah-patah. Cocok untuk penjelasan dan sejarah usaha."
+  },
+  "archive-lighttable": {
+    "title": "Meja lampu arsip",
+    "description": "Pelat kaca di meja lampu: kaca pembesar mendarat, negatif berubah positif, dan kamera menyelam ke foto berkatalog. Cocok untuk sejarah, kelas, dan cerita keluarga."
+  },
+  "art-deco": {
+    "title": "Art deco",
+    "description": "Garis emas di atas hitam pekat, panel judul terbuka dari tengah, lampu marquee menyala bergantian, pintu jadi transisi. Cocok untuk acara, peluncuran, kelas, dan cerita."
+  },
+  "ascii-crt": {
+    "title": "ASCII CRT",
+    "description": "Gambar dari huruf asli di grid monospace, menyala kuning di layar tabung; satu baris ketikan runtuh jadi gambar. Cocok untuk kelas teknologi, kreator, dan teaser."
+  },
+  "bauhaus-geometry": {
+    "title": "Bauhaus",
+    "description": "Kertas krem dengan merah, kuning, biru, dan hitam; lingkaran, kotak, dan segitiga jadi angka, blok warna membuka teks. Cocok untuk kelas, seri kreator, dan tips toko."
+  },
+  "benchmark-hud": {
+    "title": "Papan skor",
+    "description": "Panggung gelap, garis tipis, teks muncul seperti dipindai, kurung mengunci satu nilai, dan meteran 270°. Cocok untuk hasil uji, rapor, peringkat, dan laporan usaha."
+  },
+  "black-blob-comic": {
+    "title": "Komik bulatan hitam",
+    "description": "Komik gambar tangan di panggung putih: pekerja hitam bermata titik mengangkut, memilah, dan menjembatani satu ide per adegan. Cocok untuk menjelaskan proses dan tips."
+  },
+  "blueprint": {
+    "title": "Cetak biru",
+    "description": "Gambar teknik putih di kertas biru, digambar berurutan dan direvisi dengan tangan, satu bagiannya hidup. Cocok untuk cara kerja produk, kelas sains, kreator, dan fiksi."
+  },
+  "brick-toy": {
+    "title": "Balok mainan",
+    "description": "Balok mainan di meja asli, direkam makro: robot balok berpose stop-motion, menara roboh lalu dibangun lagi. Cocok untuk kelas anak, kreator, toko, dan cerita."
+  },
+  "briefing-board": {
+    "title": "Papan briefing",
+    "description": "Papan tulis asli dengan garis spidol biru, magnet yang dihitung, foto guntingan, dan cap merah; kamera mengikuti garisnya. Cocok untuk usaha, guru, dan cerita."
+  },
+  "calm-studio": {
+    "title": "Studio tenang",
+    "description": "Studio yang tenang: kertas terang, aksen nila, gradasi ungu-hijau, muncul pelan, pembicara di tengah, dan kartu langkah layar penuh. Cocok untuk tutorial dan kelas."
+  },
+  "caption-news": {
+    "title": "Berita caption besar",
+    "description": "Caption raksasa menghantam footage, kata kunci di blok kuning, angka bergulir, label sumber, dan freeze frame. Cocok untuk berita, cek fakta, kelas, dan kreator."
+  },
+  "cel-anime-80s": {
+    "title": "Anime 80-an",
+    "description": "Anime cel 1980-an: tokoh berwarna datar di kota neon yang dilukis, judul krom, dan subtitle ala kaset. Cocok untuk pembuka kanal, promo kelas, acara malam, dan nostalgia."
+  },
+  "chalkboard": {
+    "title": "Papan tulis kapur",
+    "description": "Kapur menulis soal di papan hijau, murid bertanya, jawaban salah dihapus dan yang benar ditulis di tempatnya. Cocok untuk pelajaran, meluruskan mitos, dan asal-usul kata."
+  },
+  "chat-testimonial": {
+    "title": "Testimoni chat",
+    "description": "Pesan diketik huruf demi huruf di gelembung chat, datang balasan, lalu bintang dan ajakan bertindak. Cocok untuk ulasan pelanggan, komentar penonton, dan pesan murid."
+  },
+  "cheerful-stickers": {
+    "title": "Stiker ceria",
+    "description": "Warna datar cerah, kartu dan label harga yang muncul seperti stiker, maskot lucu, dan tombol yang menyalakan layar. Cocok untuk promo jasa, menu baru, dan kreator."
+  },
+  "cinema-subtitles": {
+    "title": "Subtitle sinema",
+    "description": "Footage berbingkai letterbox, segel judul kaligrafi, narasi di kartu kertas gading hanya saat narator bicara, dialog putih. Cocok untuk cerita dan rekap."
+  },
+  "cinematic-ui": {
+    "title": "UI sinematik",
+    "description": "Aplikasimu direkam seperti film: close-up curam melayang di hitam, fokus setipis silet, kamera bergerak pelan, lalu satu kalimat dan logo diam. Cocok untuk aplikasi."
+  },
+  "circuit-board": {
+    "title": "Papan sirkuit",
+    "description": "Jalur tembaga, pad emas, dan sablon putih di papan hijau; paket mengalir sebagai cahaya di jalur tembaga. Cocok untuk rute, proses, pengiriman, dan cara kerja sistem."
+  },
+  "city-symphony": {
+    "title": "Simfoni kota",
+    "description": "Time-lapse kota dipotong mengikuti ketukan: lalu lintas jadi sungai cahaya, satu rem, lalu potong ke hitam. Cocok untuk komunitas, tempat, kelas, dan cerita."
+  },
+  "clay-serif": {
+    "title": "Buku hangat",
+    "description": "Halaman buku gading dengan satu aksen tanah liat, huruf serif tenang, garis bawah tangan, dan fade pelan. Cocok untuk kelas, opini kreator, studio kecil, dan cerpen."
+  },
+  "clean-os": {
+    "title": "Layar bersih",
+    "description": "Pembicara bergantian dengan layar HP putih: kata kecil muncul dari blur, notifikasi, centang, kotak pilihan merah, dan coretan pena. Cocok untuk kreator dan kelas."
+  },
+  "countdown": {
+    "title": "Layar hitung mundur",
+    "description": "Jam hitung mundur berdetak, layar terbelah makin banyak menuju nol, lalu menyatu jadi satu shot. Cocok untuk peluncuran, buka toko, premiere kreator, dan wisuda."
+  },
+  "crayon-book": {
+    "title": "Buku krayon",
+    "description": "Halaman buku cerita digambar krayon di kertas bertekstur, lalu sapuan cat air membawa malam dan memunculkan bintang. Cocok untuk acara, kelas anak, kreator, dan dongeng."
+  },
+  "dark-stage": {
+    "title": "Panggung gelap",
+    "description": "Panggung nyaris hitam dan kursor beraksen; notifikasi, file, dan foto menumpuk saat kamera mundur, lalu terkunci. Cocok untuk aplikasi, layanan digital, dan kelas."
+  },
+  "data-infographic": {
+    "title": "Infografis data",
+    "description": "Judul, satu angka besar yang menghitung naik, dan grafik batang yang tumbuh dari satu garis dasar, dibuat dengan HTML biasa sehingga tiap angka tetap bisa diedit."
+  },
+  "data-journal": {
+    "title": "Jurnal data",
+    "description": "Kertas salem, judul serif, batang berlabel langsung, angka besar yang menghitung, dan baris sumber. Cocok untuk hasil uji, perbandingan harga, laporan kanal, dan kelas."
+  },
+  "data-physical": {
+    "title": "Data jadi benda",
+    "description": "Angka menjadi tumpukan pelat logam dan akrilik di cakram kayu, disinari seperti foto studio, kamera meluncur melewatinya. Cocok untuk laporan, komunitas, dan kreator."
+  },
+  "dataviz": {
+    "title": "Cerita data",
+    "description": "Grafik digambar tanda demi tanda dengan pensil merah-biru di kertas krem, lengkap dengan catatan tangan. Cocok untuk laporan usaha, kelas, kreator, dan cerita data."
+  },
+  "desktop-flythrough": {
+    "title": "Terbang di meja kerja",
+    "description": "Kartu aplikasi kertas di meja bermandi matahari, mainan piksel melompat mengikuti ketukan, kamera melesat lalu mundur. Cocok untuk tur produk dan peluncuran."
+  },
+  "dev-console": {
+    "title": "Terminal",
+    "description": "Terminal gelap tempat teks terketik dari karakter acak, dengan seleksi biru dan prompt $ hijau. Cocok untuk tutorial alat, layanan teknologi, kelas coding, dan dev log."
+  },
+  "editorial-paper": {
+    "title": "Kertas koran",
+    "description": "Kertas krem bertekstur, huruf serif tebal, satu stabilo kuning, kartu indeks miring, dan angka bercap merah. Cocok untuk cerita usaha, dokumenter, sejarah, dan kelas."
+  },
+  "empty-hallway-tape": {
+    "title": "Rekaman lorong kosong",
+    "description": "Rekaman handycam 1990-an di lorong lampu neon yang kosong: pengumuman aturan, lampu padam, zoom ke ujung yang gelap. Cocok untuk escape room, misteri, dan kreator horor."
+  },
+  "endless-canvas": {
+    "title": "Kanvas tanpa putus",
+    "description": "Satu gerakan kamera tanpa putus di atas kanvas gelap, mengikuti garis bercahaya dari langkah ke langkah. Cocok untuk alur layanan, tutorial, dan proses."
+  },
+  "engraving": {
+    "title": "Ukiran tembaga",
+    "description": "Pahat mengukir tembaga, cetakan terkelupas, sosok terbentuk dari arsiran, lalu kaca pembesar dan cat air. Cocok untuk taman, museum, kelas sains, dan warisan budaya."
+  },
+  "flash-sale": {
+    "title": "Flash sale",
+    "description": "Persen diskon yang meletup, dua pita bergerak bersilangan, tenggat yang dicap jelas. Cocok untuk promo terbatas, rilis merchandise kreator, atau kelas yang segera tutup."
+  },
+  "frosted-aurora": {
+    "title": "Aurora kaca buram",
+    "description": "Aurora pelan di latar gelap, teks naik dari blur, kartu kaca buram yang berkilau, dan kabut di antara adegan. Cocok untuk peluncuran, kelas online, dan kanal kreator."
+  },
+  "game-show": {
+    "title": "Kuis TV",
+    "description": "Maskot mainan bergaris tebal di set warna permen, tiap gerak ikut ketukan, tiap ronde ditutup satu kata vonis. Cocok untuk lomba, acara, rekap kreator, dan kelas."
+  },
+  "glass-product": {
+    "title": "Produk kaca",
+    "description": "Benda kaca dan logam di studio gelap: cahaya menyusuri tepinya, bagian-bagiannya terurai, lalu menutup dan bersinar. Cocok untuk peluncuran, ulasan gadget, dan sains."
+  },
+  "halftone-dossier": {
+    "title": "Berkas kasus",
+    "description": "Map arsip krem, titik-titik halftone, judul bergeser dengan bayangan, dan cap yang dihentakkan. Cocok untuk konten lucu, kelas, toko, dan cerita ringan."
+  },
+  "hologram-hud": {
+    "title": "Hologram HUD",
+    "description": "Benda dipindai jadi wireframe bercahaya; kotak bidik mengunci satu bagian, penutup bergeser, angka bergulir. Cocok untuk spesifikasi produk, kelas teknik, dan gadget."
+  },
+  "impasto": {
+    "title": "Cat minyak tebal",
+    "description": "Lukisan cat minyak pisau palet: dunia hujan yang kelabu, satu benda berwarna, lalu warna kembali. Cocok untuk toko bunga, kreator seni, kelas melukis, dan cerita kota."
+  },
+  "ink-wash": {
+    "title": "Lukisan tinta",
+    "description": "Lukisan tinta di kertas beras: sapuan kuas jadi bambu dan bukit berkabut, gulungan langkah, kertas kosong, satu cap merah. Cocok untuk perajin, budaya, dan kelas seni."
+  },
+  "instant-order": {
+    "title": "Pesanan kilat",
+    "description": "Permintaan diketik, kamera menukik ke tombol, hasilnya muncul, lalu potongan bukti yang cepat. Cocok untuk pesanan custom, jasa, dan konten \"kamu minta, aku buatkan\"."
+  },
+  "instrument-panel": {
+    "title": "Panel instrumen",
+    "description": "Panel abu-abu ala buku manual: angka LCD dot-matrix, tombol yang ditekan menyalakan LED, sapuan rana. Cocok untuk spesifikasi, tarif jasa, tutorial, dan ulasan gadget."
+  },
+  "iso-infographic": {
+    "title": "Infografis isometrik",
+    "description": "Diorama isometrik dari balok datar tiga warna, pin label tipis, sisipan bundar, dan angka dari ikon. Cocok untuk alur layanan, rantai pasok, dan materi kelas."
+  },
+  "isometric-anatomy": {
+    "title": "Anatomi isometrik",
+    "description": "Gambar isometrik presisi satu mesin nyata di kertas putih, garis tinta tipis, angka yang hidup, dan tampilan terurai. Cocok untuk penjelasan dan tutorial."
+  },
+  "isometric-explainer": {
+    "title": "Penjelasan isometrik",
+    "description": "Panggung isometrik yang berubah tiap beat: masalah menumpuk, waktu habis, lalu solusinya datang. Layar lebar; cocok untuk penjelasan, kelas online, dan situs video."
+  },
+  "isometric-picture-book": {
+    "title": "Buku gambar isometrik",
+    "description": "Tempat isometrik berwarna datar, orang tanpa wajah mengikuti satu aturan berurutan, kata-kata serif mendarat di tanah. Cocok untuk etika, antrean, proses, dan cara kerja."
+  },
+  "isometric-stack": {
+    "title": "Tumpukan isometrik",
+    "description": "Grid isometrik biru-abu tempat lempengan jatuh menumpuk lapis demi lapis, satu warna utama, dan angka yang menghitung. Cocok untuk kelas, produk, dan kreator teknologi."
+  },
+  "kinetic-documentary": {
+    "title": "Dokumenter kinetik",
+    "description": "Dokumenter arsip hitam-putih dengan satu merah: kata muncul saat diucapkan, cetakan foto, jendela, dan foto instan. Cocok untuk cerita usaha, sejarah, dan esai."
+  },
+  "kinetic-type": {
+    "title": "Teks bergerak",
+    "description": "Kata-kata besar masuk bergantian mengikuti irama. Cocok untuk slogan, ajakan bertindak, dan pengumuman."
+  },
+  "kinetic-typography": {
+    "title": "Tipografi kinetik",
+    "description": "Baris pendek huruf besar, tiap kata mendarat di ketukannya sendiri, satu adegan per baris, satu kata aksen per baris. Cocok untuk hook, kutipan, dan slogan."
+  },
+  "kino-montage": {
+    "title": "Montase konstruktivis",
+    "description": "Foto arsip dicetak dua warna plus merah, teks di pita miring, angka yang menghitung, dan potongan berirama. Cocok untuk kerja komunitas, sejarah usaha, dan pencapaian."
+  },
+  "knowledge-window": {
+    "title": "Jendela ilmu",
+    "description": "Wajah penuh berganti kartu gelap bercahaya saat pembicara mengecil jadi avatar bundar, dengan subtitle sepanjang video. Cocok untuk guru, edukator, ulasan, dan usaha."
+  },
+  "lidar-survey": {
+    "title": "Pindaian titik laser",
+    "description": "Awan titik laser melayang di gelap, kanopi terangkat, titik memadat jadi permukaan yang diukur. Cocok untuk kelas arkeologi, peta, properti, dan sains."
+  },
+  "living-screencast": {
+    "title": "Rekaman layar hidup",
+    "description": "Tampilan aplikasi digambar ulang seperti rekaman layar: zoom ke kursor dan maskot piksel memerankan aplikasinya. Cocok untuk tutorial aplikasi, kreator, dan kelas."
+  },
+  "lowpoly-island": {
+    "title": "Pulau low-poly",
+    "description": "Pulau kecil dari ubin heksagon low-poly naik dari laut; pohon dan rumah memantul masuk, tepinya pudar ke kabut. Cocok untuk alur proses, kelas, kreator, dan cerita."
+  },
+  "magazine-cover": {
+    "title": "Sampul majalah",
+    "description": "Pembicara jadi sampul majalah: masthead raksasa di belakang kepala, nomor edisi, judul-judul sampul, dan barcode. Cocok untuk usaha, kreator, profil, dan cerita."
+  },
+  "maths-plane": {
+    "title": "Bidang matematika",
+    "description": "Grid hitam, huruf serif ditulis goresan demi goresan, kotak kuning di bagian penting, dan warna yang punya arti. Cocok untuk kelas, kanal sains, tutorial, dan teka-teki."
+  },
+  "memphis-diorama": {
+    "title": "Diorama Memphis",
+    "description": "Maket tempat dengan warna datar Memphis, garis tinta, bayangan ungu, dan pola kecil; ada gerak kecil, ikon yang memantul, dan suasana malam. Cocok untuk cerita tempat."
+  },
+  "menu-board": {
+    "title": "Papan menu",
+    "description": "Item dan harga muncul baris demi baris seperti papan menu kafe, dengan catatan tulisan tangan. Cocok untuk menu makanan, daftar harga jasa, dan jadwal kelas."
+  },
+  "metrics-dashboard": {
+    "title": "Dashboard metrik",
+    "description": "Dashboard gelap: satu metrik turun merah, kartu muncul, lalu angka naik dan garis grafik tergambar. Cocok untuk jasa iklan, laporan kanal kreator, dan kelas data."
+  },
+  "microscope": {
+    "title": "Lensa mikroskop",
+    "description": "Satu zoom tanpa putus dari kaca preparat ke satu sel, ukuran dibaca dari gambar, fokus bernapas di tiap lensa. Cocok untuk kelas biologi, produsen makanan, dan skincare."
+  },
+  "midcentury-toon": {
+    "title": "Kartun 50-an",
+    "description": "Kartun datar 1950-an: warna tercetak meleset dari garis tinta, presenter diam yang hanya menggerakkan tangan. Cocok untuk jasa rumah, tutorial, dan kelas."
+  },
+  "news-package": {
+    "title": "Berita TV",
+    "description": "Paket berita TV: pelat kanal jadi logo pojok, daftar berita, strap nama di bawah, dan papan angka yang berbalik. Cocok untuk buletin komunitas dan laporan lokal."
+  },
+  "newsreel": {
+    "title": "Berita bioskop 1920-an",
+    "description": "Gerbang proyektor perak, lampu sorot, koran berputar ke lensa, kartu tempat dan tanggal, dan peta berbintang. Cocok untuk sejarah usaha, ulang tahun, dan kisah lokal."
+  },
+  "number-charts": {
+    "title": "Angka dan grafik",
+    "description": "Angka besar menghitung naik, batang tumbuh, dan cincin persen terisi. Cocok untuk pencapaian usaha, statistik kanal, dan pelajaran berbasis data."
+  },
+  "one-line": {
+    "title": "Satu garis",
+    "description": "Satu garis tinta tak pernah lepas dari kertas hangat; kamera mengikuti pena dan adegan berubah bentuk tanpa potongan. Cocok untuk cerita pribadi, hadiah, dan brand."
+  },
+  "orbiting-cards": {
+    "title": "Kartu mengorbit",
+    "description": "Kartu foto mengitari pembicara, lewat di belakang kepala dan depan dada, dengan judul dua baris di atas. Cocok untuk kreator, kelas, portofolio, dan usaha."
+  },
+  "panel-breakout": {
+    "title": "Kepala keluar panel",
+    "description": "Pembicara duduk di panel bersudut bulat di latar terang, kepalanya keluar dari tepi panel, dengan sebelum-sesudah atau daftar di atas. Cocok untuk video penjelasan."
+  },
+  "paper-figure": {
+    "title": "Makalah riset",
+    "description": "Halaman makalah putih: serif tenang, nomor baris, keterangan Gambar 1, kotak biru tipis, dan angka yang tepat. Cocok untuk ulasan riset, laporan toko, dan kelas."
+  },
+  "paper-lantern": {
+    "title": "Lampion kertas",
+    "description": "Tiga kotak lampu kertas berukir disinari dari belakang: sungai perahu bercahaya, gerobak berjendela, dan bulan raksasa. Cocok untuk lapak malam, acara, dan cerita."
+  },
+  "paper-podcast": {
+    "title": "Podcast kertas",
+    "description": "Wajah pembicara apa adanya, caption dua tingkat di kartu biru tua, properti kertas, foto instan, dan tulisan tangan di samping wajah. Cocok untuk podcast dan kelas."
+  },
+  "paper-popup": {
+    "title": "Buku pop-up",
+    "description": "Buku pop-up jadi panggung: tokoh kertas bertepi putih, latar yang berdiri dari halaman, papan gantung, dan balon kata. Cocok untuk cerita anak, kelas, dan tempat."
+  },
+  "papercut-red": {
+    "title": "Guntingan kertas merah",
+    "description": "Kertas merah digunting, roset lipat terbuka, dan jendela malam bercahaya lewat lubangnya. Cocok untuk perayaan, kerajinan, kelas tradisi, dan cerita rakyat."
+  },
+  "particle-field": {
+    "title": "Partikel bintang",
+    "description": "Hitam angkasa dengan debu melayang, huruf berkumpul dari titik cahaya, dan angka dari partikel. Cocok untuk pembuka bab, kelas sains, tur malam, dan kutipan."
+  },
+  "phone-showcase": {
+    "title": "Pamer HP",
+    "description": "Satu HP di latar pastel: kamera masuk ke layar, kartu melayang keluar, notifikasi datang, dan angka naik. Cocok untuk toko online, aplikasi, dan kreator."
+  },
+  "pictogram-motion": {
+    "title": "Piktogram",
+    "description": "Kartu cepat berirama: grid lingkaran yang barisnya bergeser, figur piktogram tanpa wajah, dan judul tebal dua bahasa. Cocok untuk aturan layanan, kelas, dan katalog."
+  },
+  "pixel-diorama": {
+    "title": "Diorama piksel",
+    "description": "Sprite piksel di diorama mini yang diterangi, dilihat dari atas dengan fokus tilt-shift; cahaya dan bayangan memandu. Cocok untuk kelas sejarah, cerita, dan kreator."
+  },
+  "pixel-mascot": {
+    "title": "Maskot piksel",
+    "description": "Kertas grid, ubin ikon dengan maskot piksel yang bergerak, kartu kuning besar berhuruf piksel, dan panel terminal T01. Cocok untuk menu baru, aplikasi, dan kreator."
+  },
+  "pixel-rpg": {
+    "title": "RPG piksel",
+    "description": "Layar RPG 16-bit: dunia piksel ber-dither, dialog yang terketik, statistik naik level, dan slot simpan. Cocok untuk klub lari, kelas, tantangan 30 hari, dan cerita."
+  },
+  "play-diagram": {
+    "title": "Diagram taktik",
+    "description": "Footage berjalan, berhenti di kilat putih, lalu dicoret: lingkaran di kaki, panah bola, ruang kosong merah, dan stopwatch. Cocok untuk pelatih, kelas teknik, dan rekap."
+  },
+  "podcast-blur-fit": {
+    "title": "Podcast bingkai blur",
+    "description": "Shot podcast lebar dua orang dimuat ke 9:16 di atas salinan blurnya, kartu hook putih, dan caption tebal kata demi kata. Cocok untuk podcast, wawancara, dan kelas."
+  },
+  "popping-words": {
+    "title": "Kata meletup",
+    "description": "Caption komik 1-2 kata memantul di atas pembicara, tiap halaman warna neon baru, dengan hook dan progress bar. Cocok untuk reaksi, tantangan, dan hiburan."
+  },
+  "poster-kinetic": {
+    "title": "Poster kontras",
+    "description": "Warna latar berganti lewat bilah tiap potongan, huruf raksasa jatuh, dan kata dihentakkan ke kiri dan kanan. Cocok untuk turnamen, bab kelas, hook, dan angka penting."
+  },
+  "printed-long-take": {
+    "title": "Cetak satu tarikan",
+    "description": "Pemandangan digambar seperti cetakan scratchboard dengan tinta, kertas, dan satu merah, dilintasi satu gerak kamera tanpa putus. Cocok untuk perjalanan dan cerita tempat."
+  },
+  "product-ad": {
+    "title": "Iklan produk",
+    "description": "Iklan produk empat beat: hook dengan harga, produk muncul di kartu, tiga fitur bukti, dan tombol ajakan yang diam di akhir. Cocok untuk toko online dan jualan."
+  },
+  "product-hero": {
+    "title": "Produk utama",
+    "description": "Satu benda jadi bintang di bawah sinar berputar: jatuh masuk, namanya naik, harganya menghitung. Cocok untuk jualan satu produk, merchandise kreator, atau buku baru."
+  },
+  "product-page": {
+    "title": "Halaman produk",
+    "description": "Ulasan yang ditata seperti halaman produk: pembicara keluar dari kartu footage, judul tebal, gambar garis tipis, dan pil kata. Cocok untuk ulasan aplikasi, alat, buku."
+  },
+  "rapid-minigames": {
+    "title": "Minigame kilat",
+    "description": "Game sangat pendek yang bersambung: satu kata perintah, satu aksi, gaya gambar baru tiap ronde, makin cepat. Cocok untuk promo warung, kuis, dan konten seru."
+  },
+  "red-collage": {
+    "title": "Kolase merah",
+    "description": "Pembicara hitam-putih, satu kata merah raksasa bercahaya di belakang kepala, dan tiga baris tebal di bawah wajah. Cocok untuk kreator, coach, kelas, dan promo."
+  },
+  "rubber-hose": {
+    "title": "Kartun 1930-an",
+    "description": "Kartun hitam-putih bertinta tangan: tangan kaki selang karet, sarung tangan putih, mata pai, dan film tua tergores. Cocok untuk maskot usaha, kanal anak, dan cerita lucu."
+  },
+  "satellite-briefing": {
+    "title": "Citra satelit",
+    "description": "Citra dari atas dengan garis ukur putih tipis dan bidikan; zoom dari orbit, lalu gambar bertanggal dipindai. Cocok untuk proyek lingkungan, tempat, dan laporan."
+  },
+  "scifi-toon": {
+    "title": "Kartun fiksi ilmiah",
+    "description": "Kartun TV dewasa dengan garis tebal yang bergoyang, warna datar, mata putih besar, dan portal bercahaya. Cocok untuk komedi, klub, kelas anak, dan brand teknologi."
+  },
+  "shadow-puppet": {
+    "title": "Wayang",
+    "description": "Wayang kulit berwarna diukir seperti renda di kelir berlampu minyak, bergetar di tangkainya. Cocok untuk dongeng anak, cerita rakyat, budaya, dan kelas bercerita."
+  },
+  "shifting-layout": {
+    "title": "Tata letak berubah",
+    "description": "Kotak wajah yang berubah bentuk: zoom, layar terbelah, kartu kecil di bawah; grid gelap, cap merah, nama lama dicoret. Cocok untuk kreator, toko, dan kelas."
+  },
+  "silent-film": {
+    "title": "Film bisu",
+    "description": "Film bisu bergaya ukiran di bioskop tua: gambar 4:3 berkedip di antara tirai beludru dan kartu judul untuk dialog. Cocok untuk komedi dan cerita sehari-hari."
+  },
+  "silkscreen-poster": {
+    "title": "Poster sablon",
+    "description": "Poster disablon di depan kamera satu tinta demi satu: warna datar, langit bergaris, dan celah registrasi tipis. Cocok untuk acara komunitas, konser, dan wisata."
+  },
+  "split-step": {
+    "title": "Langkah layar terbelah",
+    "description": "Bagian atas berisi lencana langkah, judul serif, dan jendela aplikasi yang bergerak mengikuti ucapan; pembicara di bawah. Cocok untuk tutorial dan kelas."
+  },
+  "split-talking-head": {
+    "title": "Pembicara layar terbelah",
+    "description": "Pembicara di panggung hitam hangat, caption kata demi kata, dan layar terbelah dengan panel jendela, chip, dan kartu yang memantul. Cocok untuk kreator, guru, dan usaha."
+  },
+  "spotlight-words": {
+    "title": "Kata disorot",
+    "description": "Caption kapital tebal 2-3 kata di atas pembicara, kata yang diucapkan menyala, hook dua baris di atas, dan progress bar. Cocok untuk kreator, kelas, tips, dan usaha."
+  },
+  "spy-titles": {
+    "title": "Judul film mata-mata",
+    "description": "Pembuka film mata-mata 1960-an dari kertas guntingan: siluet berlari, huruf jadi latar, judul tersusun. Cocok untuk pembuka acara, teaser, peluncuran, dan misteri."
+  },
+  "stage-recap": {
+    "title": "Rekap panggung",
+    "description": "Footage 16:9 di jendela bergaris emas di atas salinan blurnya, judul hook, papan nama, kartu data, kutipan, dan subtitle bercahaya. Cocok untuk cerita dan rekap."
+  },
+  "stained-glass": {
+    "title": "Kaca patri",
+    "description": "Jendela kaca patri di aula batu gelap, menyala hanya di bagian yang kena matahari; cerita bergerak panel demi panel. Cocok untuk warisan, kerajinan, dan cerita tenang."
+  },
+  "step-deck": {
+    "title": "Deretan langkah",
+    "description": "Kata yang diucapkan muncul di belakang kepala, kartu biru tua dan putih tiap 1-2 detik, dan angka miring raksasa tiap langkah. Cocok untuk tips, tutorial, dan kelas."
+  },
+  "stickman-block": {
+    "title": "Stickman balok",
+    "description": "Stickman putih berkepala kubus berlari di dunia balok datar, menarik tuas, dan menyeberangi jembatan angkat dalam satu shot. Cocok untuk demo cara kerja dan pelajaran."
+  },
+  "stickman-cinematic": {
+    "title": "Stickman sinematik",
+    "description": "Stickman berkupluk merah dan kaos kuning di dunia penuh warna: lembah, ngarai, puncak, cahaya film, dan kedalaman. Cocok untuk kisah perjalanan, motivasi, dan promo."
+  },
+  "stickman-classic": {
+    "title": "Stickman klasik",
+    "description": "Stickman bergaris tebal rata di kanvas putih polos, judul huruf balok besar, dan properti merah dan biru yang mencolok. Cocok untuk edukasi, tips, dan cerita."
+  },
+  "stickman-color": {
+    "title": "Stickman berwarna",
+    "description": "Gambar tangan warna lembut di kertas hangat: stickman berkepala bulat, ruangan berwarna, judul tulisan tangan, dan subtitle di label gading. Cocok untuk tips dan edukasi."
+  },
+  "stickman-history": {
+    "title": "Stickman sejarah",
+    "description": "Kartun sejarah: stickman berkepala putih berleher pendek dengan wajah ekspresif, kostum zaman, dan dunia cel-shaded. Cocok untuk kisah asal usaha dan pelajaran sejarah."
+  },
+  "stickman-landscape": {
+    "title": "Stickman pemandangan",
+    "description": "Tokoh garis tipis berwajah gading polos bekerja di pemandangan lukisan tangan ala anime, langit kobalt, dan tekstur guas. Cocok untuk cerita tenang dan kelas kerajinan."
+  },
+  "stickman-line": {
+    "title": "Stickman garis",
+    "description": "Stickman garis pena di kertas grid tipis dengan ekspresi besar, properti merah dan kuning gambar tangan, dan judul tulisan tangan. Cocok untuk edukasi, tips, dan cerita."
+  },
+  "stickman-meme": {
+    "title": "Stickman meme",
+    "description": "Tokoh meme lukisan kasar berkepala putih pipih dan tangan kaki bertinta tebal memerankan cerita pasar di dunia hangat berlapis. Cocok untuk anekdot lucu."
+  },
+  "stickman-myth": {
+    "title": "Stickman mitos",
+    "description": "Tokoh kartun ekspresif bergaris cokelat tua memerankan mitos di dunia berlapis yang diterangi, tiap potongan menambah satu fakta. Cocok untuk mitos dan legenda."
+  },
+  "stickman-noir": {
+    "title": "Stickman noir",
+    "description": "Sosok berkerudung berkepala hitam bermata krem di kota ungu gelap, cahaya kuning dari lampu dan jendela, teks menyala kata demi kata. Cocok untuk cerita dan promo."
+  },
+  "stickman-pixel": {
+    "title": "Stickman piksel",
+    "description": "Kurir stickman piksel putih menghadapi tiga pilihan, menekan tombol, dan menyeberangi jembatan, ditutup renungan yang diketik. Cocok untuk pelajaran soal pilihan."
+  },
+  "stickman-presenter": {
+    "title": "Stickman presenter",
+    "description": "Presenter berkepala bulat bercerita dari kanan bawah sementara stickman beraksi slapstick di kiri, caption dengan kata kunci merah. Cocok untuk edukasi dan tips."
+  },
+  "stickman-rubber": {
+    "title": "Stickman karet",
+    "description": "Stickman setipis rambut bertangan kaki elastis memerankan lelucon slapstick di set 1930-an bertinta tangan. Cocok untuk lelucon cerita, punchline produk, dan pelajaran."
+  },
+  "stickman-stone-age": {
+    "title": "Stickman zaman batu",
+    "description": "Komedi gelap zaman batu: stickman berkepala putih yang ekspresif berbaju kulit totol, gua, dataran, dan api unggun. Cocok untuk iklan bercerita yang lucu dan edukasi."
+  },
+  "stickman-studio": {
+    "title": "Stickman studio",
+    "description": "Stickman berkupluk merah dan kaos kuning di studio putih terang dengan lantai grid dan panel kaca biru bercahaya. Cocok untuk tutorial teknologi, tips kerja, dan kelas."
+  },
+  "stickman-survival": {
+    "title": "Stickman bertahan hidup",
+    "description": "Ilustrasi 2D penuh warna bergaris tinta, tokoh berkepala bulat bersarung tangan putih, dan malam yang tegang. Cocok untuk tips siaga bencana, toko outdoor, dan cerita."
+  },
+  "stickman-tv": {
+    "title": "Stickman TV",
+    "description": "Latar gelap, siluet putih-abu berkepala polos, judul balok, garis putus-putus, sisipan CCTV, coretan merah, dan glitch sinyal. Cocok untuk edukasi dan penjelasan."
+  },
+  "stickman-warm": {
+    "title": "Stickman hangat",
+    "description": "Stickman berbadan putih di dunia kartun 2D penuh warna, tempat baru tiap adegan, cahaya hangat. Cocok untuk cerita, kisah pelanggan, dan konten harian."
+  },
+  "swiss-grid": {
+    "title": "Grid Swiss",
+    "description": "Kertas abu-abu, tinta hitam, dan satu warna sinyal; teks naik dari garis dasar, pisau menggaris kata kunci, kolom tinta menyapu. Cocok untuk kelas, kreator, dan jasa."
+  },
+  "swiss-motion": {
+    "title": "Tipografi Swiss",
+    "description": "Desain grafis Swiss yang bergerak: grid modular, angka raksasa, satu warna sinyal, halaman disusun aturan demi aturan. Cocok untuk percetakan, kreator, kelas, dan acara."
+  },
+  "tactile-paper": {
+    "title": "Kertas taktil",
+    "description": "Kertas koran di latar marun yang terbuka dan dibalik seperti halaman, gerak stop-motion bertahap, dan wajah di balik halaman. Cocok untuk cerita, sejarah, dan edukasi."
+  },
+  "talking-head": {
+    "title": "Video pembicara",
+    "description": "Video pembicara diedit dari transkripnya: jeda dipotong, dibingkai ulang ke vertikal, caption, nama di bawah, sorotan, B-roll, musik latar, lalu kartu penutup."
+  },
+  "teardown": {
+    "title": "Bongkar produk",
+    "description": "Produk difoto seperti packshot, lalu dibongkar: lapisan terangkat, tiap bagian diberi nama dan nomor, kamera menyelam, lalu menutup. Cocok untuk servis dan kelas."
+  },
+  "tier-list": {
+    "title": "Tier list di dada",
+    "description": "Tabel tingkat S sampai F di dada pembicara; tiap item muncul saat disebut dan jatuh ke tingkatnya saat vonis, di bawah judul oranye. Cocok untuk ulasan dan peringkat."
+  },
+  "tilt-shift": {
+    "title": "Kota miniatur",
+    "description": "Tempat ramai dilihat dari tinggi lewat lensa tilt-shift: pita tajam tipis, warna cat maket, dan time-lapse yang melompat. Cocok untuk pasar, acara, pelabuhan, dan toko."
+  },
+  "transit-map": {
+    "title": "Peta kereta",
+    "description": "Peta jalur kereta tercetak di meja gelap, digambar ujung pena bercahaya di bawah kamera miring, dengan stasiun transit dan penghitung. Cocok untuk roadmap dan rute."
+  },
+  "two-ink-print": {
+    "title": "Cetak dua tinta",
+    "description": "Tinta kuning, biru, dan merah muda bertumpuk di kertas hangat, titik halftone, pelat meleset, dan matahari bundar. Cocok untuk acara komunitas, toko kecil, dan zine."
+  },
+  "typed-into-product": {
+    "title": "Diketik jadi produk",
+    "description": "Permintaan diketik dan dikirim, lalu dijawab kartu, harga, dan proses yang berjalan, dengan dorongan kamera pelan. Cocok untuk jualan lewat chat, jasa, dan kreator."
+  },
+  "ukiyoe": {
+    "title": "Ukiyo-e",
+    "description": "Cetak balok kayu Jepang yang bergerak: blok warna bergeser lalu pas, garis ukir, langit bergradasi, dan gulungan digeser. Cocok untuk wisata, budaya, dan perjalanan."
+  },
+  "urban-sketch": {
+    "title": "Sketsa kota",
+    "description": "Jalan yang disketsa: garis pena sepia dulu, lalu cat air mengalir masuk lewat masker basah saat kamera melayang. Cocok untuk rute wisata, kafe, kelas, dan cerita kota."
+  },
+  "visual-investigation": {
+    "title": "Investigasi visual",
+    "description": "Meja investigasi yang dingin: footage abu-abu, dokumen ketikan, pesan berjam, kursor merah di grafik, dan frame dilingkari. Cocok untuk cek fakta dan cerita komunitas."
+  },
+  "visual-story": {
+    "title": "Cerita visual",
+    "description": "Satu dunia ilustrasi dengan kamera bergerak, teks kata demi kata dengan kotak sorot, dan angka yang menghitung. Cocok untuk edukasi, fakta unik, dan cerita pendek."
+  },
+  "warm-notebook": {
+    "title": "Buku catatan",
+    "description": "Kertas krem bertitik, judul miring yang muncul huruf demi huruf, kartu stiker bertepi tinta, dan coretan merah. Cocok untuk tutorial pemula, kelas, kreator, dan vlog."
+  },
+  "watercolor": {
+    "title": "Cat air",
+    "description": "Halaman jurnal yang melukis dirinya: cat air bening di kertas katun, matahari merah bata, dan catatan serif. Cocok untuk wisata, kelas, cerita alam, dan kreator."
+  },
+  "white-model": {
+    "title": "Maket putih",
+    "description": "Maket putih sebuah kawasan di ruang gelap; proyektor melukis data ke atasnya sebagai cahaya, lapis demi lapis. Cocok untuk properti, tata ruang, dan data wilayah."
+  },
+  "whiteboard": {
+    "title": "Papan tulis putih",
+    "description": "Penjelasan ditulis langsung di papan tulis putih: spidol melayang menulis goresan demi goresan, magnet bergeser, kamera berjalan. Cocok untuk kelas dan panduan."
+  },
+  "woodcut": {
+    "title": "Cukil kayu",
+    "description": "Cukil kayu yang diukir di depan mata: hitam adalah kayu, putih bekas pisau, satu warna menyala di sela ukiran. Cocok untuk cerita kerajinan, legenda, dan poster sejarah."
+  },
+  "word-behind": {
+    "title": "Kata di belakang",
+    "description": "Ruang lavender lembut, kata raksasa di belakang kepala pembicara, kata serif dicoret merah, dan kartu profil. Cocok untuk kreator, kelas, toko, dan cerita ke kamera."
+  }
+}
