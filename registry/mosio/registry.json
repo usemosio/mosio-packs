@@ -2259,7 +2259,7 @@
       "name": "step-deck",
       "type": "mosio:recipe",
       "title": "Step deck",
-      "description": "Spoken words appear behind the head, with navy and white cards every 1-2 seconds and a giant italic number for each step. Good for tips, tutorials and classes.",
+      "description": "Spoken words appear above the head, with navy and white cards every 1-2 seconds and a giant italic number for each step. Good for tips, tutorials and classes.",
       "tags": [
         "edukasi",
         "konten"
@@ -2268,11 +2268,11 @@
         "9:16",
         "16:9"
       ],
-      "version": "1.1.0",
+      "version": "1.2.0",
       "locales": {
         "id": {
           "title": "Deretan langkah",
-          "description": "Kata yang diucapkan muncul di belakang kepala, kartu biru tua dan putih tiap 1-2 detik, dan angka miring raksasa tiap langkah. Cocok untuk tips, tutorial, dan kelas."
+          "description": "Kata yang diucapkan muncul di atas kepala, kartu biru tua dan putih tiap 1-2 detik, dan angka miring raksasa tiap langkah. Cocok untuk tips, tutorial, dan kelas."
         }
       }
     },
